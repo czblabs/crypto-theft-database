@@ -660,6 +660,25 @@
  },
  {
   "date": "2026-09-15",
+  "name": "FomoPeek iPhone app",
+  "who": "wallet",
+  "how": "key",
+  "chains": [
+   "Other"
+  ],
+  "assets": "About 579,984 USDT, gathered from several blockchains",
+  "loss_usd": 580000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/fomopeek-ios-2026.html",
+  "sources": [
+   "https://cointelegraph.com/news/fomopeek-ios-app-580k-crypto-theft",
+   "https://cryptoslate.com/rogue-iphone-app-escapes-ios-sandbox-to-hijack-580000-in-usdt/",
+   "https://forklog.com/en/cryptocurrency-stealer-found-in-ios-app-fomopeek/"
+  ]
+ },
+ {
+  "date": "2026-09-15",
   "name": "D'CENT Wallet",
   "who": "wallet",
   "how": "unknown",
@@ -673,7 +692,9 @@
   "page": "https://czb.com/en/hacks/dcent-wallet-2026.html",
   "sources": [
    "https://www.halborn.com/blog/post/month-in-review-top-defi-hacks-of-september-2026",
-   "https://cryptoslate.com/nearly-20-million-in-xrp-drained-from-6678-wallets-across-six-attack-waves/"
+   "https://cryptoslate.com/nearly-20-million-in-xrp-drained-from-6678-wallets-across-six-attack-waves/",
+   "https://blockhead.co/2026/09/23/dcent-app-wallet-flaw-linked-to-theft-of-millions-of-xrp",
+   "https://en.cryptonomist.ch/2026/09/28/dcent-wallet-hack/"
   ]
  },
  {
@@ -695,6 +716,25 @@
    "https://cointelegraph.com/news/liquid-white-hats-return-270m-bitcoin-network-restart",
    "https://securityaffairs.com/198697/cyber-crime/hackers-drain-320-million-from-liquid-network-then-return-most-of-it.html",
    "https://decrypt.co/382397/liquid-network-restores-full-bitcoin-backing-two-months-after-320m-exploit"
+  ]
+ },
+ {
+  "date": "2026-09-03",
+  "name": "XRPH Wallet",
+  "who": "wallet",
+  "how": "weak_key",
+  "chains": [
+   "XRP Ledger"
+  ],
+  "assets": "About 267,664 XRP, 23.2 million XRPH and 2.43 million XRPHAI",
+  "loss_usd": 452000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/xrph-wallet-2026.html",
+  "sources": [
+   "https://cryptoslate.com/this-xrp-project-is-shutting-down-after-wallet-flaw-exposed-4000-accounts-and-drained-450000/",
+   "https://coingape.com/xrp-healthcare-to-shut-down-after-452k-wallet-breach-hits-4011-users/",
+   "https://www.cryptotimes.io/2026/09/07/xrp-healthcare-says-about-452000-taken-from-4011-wallets/"
   ]
  },
  {
@@ -1053,6 +1093,29 @@
   ]
  },
  {
+  "date": "2026-05-27",
+  "name": "Ill Bloom (five wallet apps)",
+  "who": "wallet",
+  "how": "weak_key",
+  "chains": [
+   "Bitcoin",
+   "Ethereum",
+   "Tron",
+   "Polygon",
+   "Rootstock"
+  ],
+  "assets": "Coins from wallets on five blockchains, $2.57 million of them bitcoin on the first day",
+  "loss_usd": 5690000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/ill-bloom-2026.html",
+  "sources": [
+   "https://thehackernews.com/2026/08/cryptojs-weak-rng-behind-57-million-in.html",
+   "https://thehackernews.com/2026/07/attackers-exploit-ill-bloom.html",
+   "https://cryptoslate.com/crypto-users-lost-at-least-5-69-million-because-their-wallet-seeds-were-too-predictable/"
+  ]
+ },
+ {
   "date": "2026-05-17",
   "name": "Verus-Ethereum Bridge (May 2026)",
   "who": "bridge",
@@ -1329,14 +1392,16 @@
   "chains": [
    "Other"
   ],
-  "assets": "Crypto from drained wallets",
-  "loss_usd": 7000000,
+  "assets": "Crypto from 2,520 wallet addresses",
+  "loss_usd": 8500000,
   "recovered_usd": null,
   "attribution": null,
   "page": "https://czb.com/en/hacks/trust-wallet-extension-2025.html",
   "sources": [
    "https://securityaffairs.com/186163/cyber-crime/trust-wallet-warns-users-to-update-chrome-extension-after-7m-security-loss.html",
-   "https://thedefiant.io/news/hacks/trust-wallet-confirms-usd7m-stolen-in-browser-extension-hack"
+   "https://thedefiant.io/news/hacks/trust-wallet-confirms-usd7m-stolen-in-browser-extension-hack",
+   "https://trustwallet.com/en/blog/company/trust-wallet-browser-extension-v268-incident-community-update",
+   "https://www.bleepingcomputer.com/news/security/trust-wallet-links-85-million-crypto-theft-to-shai-hulud-npm-attack/"
   ]
  },
  {
@@ -1957,6 +2022,25 @@
   ]
  },
  {
+  "date": "2025-01-21",
+  "name": "AdsPower browser wallet extensions",
+  "who": "wallet",
+  "how": "supply_chain",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "Crypto from the wallets of users who had installed an extension",
+  "loss_usd": 4700000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/adspower-2025.html",
+  "sources": [
+   "https://www.halborn.com/blog/post/explained-the-adspower-hack-january-2025",
+   "https://risky.biz/risky-bulletin-supply-chain-attack-at-adspower-browser-platform/",
+   "https://metamask.io/news/metamask-security-report-january-2025"
+  ]
+ },
+ {
   "date": "2024-12-02",
   "name": "Solana web3.js npm package",
   "who": "wallet",
@@ -2325,6 +2409,25 @@
    "https://cryptoslate.com/hacker-drains-19-5-million-from-uwu-lend-in-price-oracle-exploit/",
    "https://www.mofa.go.jp/mofaj/files/100922718.pdf",
    "https://protos.com/chart-north-korea-stole-2-8b-in-crypto-hacks-since-2024-report/"
+  ]
+ },
+ {
+  "date": "2024-06-09",
+  "name": "Loopring wallet",
+  "who": "wallet",
+  "how": "signing",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "About 1,373 ETH",
+  "loss_usd": 5000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/loopring-wallet-2024.html",
+  "sources": [
+   "https://www.theblock.co/post/299177/loopring-suffers-5-million-hack-after-guardian-two-factor-authentication-service-is-compromised",
+   "https://www.halborn.com/blog/post/explained-the-loopring-hack-june-2024",
+   "https://cryptoslate.com/lrc-falls-to-4-month-low-as-looprings-most-secured-wallets-hit-with-5-million-breach/"
   ]
  },
  {
@@ -2948,6 +3051,25 @@
  },
  {
   "date": "2023-07-12",
+  "name": "Trust Wallet for iPhone (2018 recovery phrases)",
+  "who": "wallet",
+  "how": "weak_key",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "ETH and tokens",
+  "loss_usd": null,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/trust-wallet-ios-2018-phrases-2023.html",
+  "sources": [
+   "https://sec-bit.github.io/blog/en/2024/01/19/trust-wallets-fomo3d-summer-vuln/",
+   "https://cointelegraph.com/news/us-binance-trust-wallet-ios-vulnerability",
+   "https://klever.org/blog/klever-alert-external-security-incident-update/"
+  ]
+ },
+ {
+  "date": "2023-07-12",
   "name": "Milk Sad (Libbitcoin Explorer)",
   "who": "wallet",
   "how": "weak_key",
@@ -3106,6 +3228,25 @@
   ]
  },
  {
+  "date": "2023-02-19",
+  "name": "MyAlgo wallet",
+  "who": "wallet",
+  "how": "supply_chain",
+  "chains": [
+   "Algorand"
+  ],
+  "assets": "ALGO and other coins on Algorand",
+  "loss_usd": 9200000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/myalgo-2023.html",
+  "sources": [
+   "https://decrypt.co/122360/algorand-wallet-myalgo-urgest-users-withdraw-funds-9-2m-exploit",
+   "https://cointelegraph.com/news/myalgo-users-urged-to-withdraw-as-cause-of-9-2m-hack-remains-unknown",
+   "https://coinedition.com/myalgo-unveils-how-attackers-carried-out-recent-hack/"
+  ]
+ },
+ {
   "date": "2023-02-16",
   "name": "Platypus Finance",
   "who": "defi",
@@ -3143,6 +3284,44 @@
   ]
  },
  {
+  "date": "2023-02",
+  "name": "Edge wallet",
+  "who": "wallet",
+  "how": "key",
+  "chains": [
+   "Bitcoin"
+  ],
+  "assets": "Bitcoin",
+  "loss_usd": null,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/edge-wallet-2023.html",
+  "sources": [
+   "https://crypto.news/edge-wallet-security-vulnerability-leaks-2000-private-keys",
+   "https://forklog.com/en/edge-wallet-reports-leak-of-2000-private-keys/"
+  ]
+ },
+ {
+  "date": "2022-12-26",
+  "name": "BitKeep Android app",
+  "who": "wallet",
+  "how": "supply_chain",
+  "chains": [
+   "BNB Chain",
+   "Ethereum"
+  ],
+  "assets": "BNB, USDT, DAI, ETH and other coins",
+  "loss_usd": 8000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/bitkeep-apk-2022.html",
+  "sources": [
+   "https://cointelegraph.com/news/bitkeep-completes-compensation-for-8m-apk-exploit-announces-rebranding",
+   "https://www.bitdefender.com/en-us/blog/hotforsecurity/hackers-steal-millions-in-crypto-from-android-users-who-sideloaded-trojanized-bitkeep-wallet",
+   "https://www.bankinfosecurity.com/bitkeep-to-reimburse-hacking-victims-by-march-a-20983"
+  ]
+ },
+ {
   "date": "2022-12-01",
   "name": "Ankr and Helio Protocol",
   "who": "defi",
@@ -3159,6 +3338,25 @@
    "https://www.theblock.co/post/191668/attackers-pocket-20-million-in-exploits-on-ankr-and-helio",
    "https://cointelegraph.com/news/ankr-says-ex-employee-caused-5m-exploit-vows-to-improve-security",
    "https://www.halborn.com/blog/post/explained-the-ankr-and-helio-hacks-november-2022"
+  ]
+ },
+ {
+  "date": "2022-12",
+  "name": "Trust Wallet browser extension (2022 recovery phrases)",
+  "who": "wallet",
+  "how": "weak_key",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "Coins from a few users' wallets",
+  "loss_usd": 170000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/trust-wallet-extension-2022.html",
+  "sources": [
+   "https://www.ledger.com/blog/funds-of-every-wallet-created-with-the-trust-wallet-browser-extension-could-have-been-stolen",
+   "https://www.theblock.co/post/227730/trust-wallet-vulnerability-fix",
+   "https://cointelegraph.com/news/trust-wallet-to-reimburse-users-after-170-000-security-incident"
   ]
  },
  {
@@ -3277,6 +3475,44 @@
    "https://cointelegraph.com/news/team-finance-hacker-returns-7m-to-associated-projects-after-exploit",
    "https://cointelegraph.com/news/team-finance-exploited-for-14-5m-during-protocol-migration-despite-contract-audit",
    "https://www.halborn.com/blog/post/explained-the-team-finance-hack-october-2022"
+  ]
+ },
+ {
+  "date": "2022-10-18",
+  "name": "BitKeep Swap",
+  "who": "wallet",
+  "how": "contract",
+  "chains": [
+   "BNB Chain",
+   "Polygon"
+  ],
+  "assets": "Tokens of users who had approved the swap contract",
+  "loss_usd": 1000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/bitkeep-swap-2022.html",
+  "sources": [
+   "https://www.theblock.co/post/177923/hacker-steals-1-million-from-bitkeeps-token-swap-service",
+   "https://cryptoslate.com/bitkeep-unveils-redemption-portal-for-victims-of-swap-hack/"
+  ]
+ },
+ {
+  "date": "2022-10-11",
+  "name": "Rabby Swap",
+  "who": "wallet",
+  "how": "contract",
+  "chains": [
+   "Ethereum",
+   "BNB Chain"
+  ],
+  "assets": "Tokens of users who had approved the swap contract",
+  "loss_usd": 200000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/rabby-swap-2022.html",
+  "sources": [
+   "https://www.theblock.co/post/176284/rabby-wallet-exploit-prompts-users-to-revoke-access",
+   "https://www.halborn.com/blog/post/a-hat-trick-of-defi-hacks-underscores-the-importance-of-defi-security"
   ]
  },
  {
@@ -4484,7 +4720,8 @@
   "page": "https://czb.com/en/hacks/iota-trinity-wallet-2020.html",
   "sources": [
    "https://blog.iota.org/trinity-attack-incident-part-1-summary-and-next-steps-8c7ccc4d81e8/",
-   "https://www.theblock.co/news/regulation/2020-02-21-iota-foundation-expects-to-reactivate-network-by-march-2-following-2m-user-wallet-attack-56637"
+   "https://www.theblock.co/news/regulation/2020-02-21-iota-foundation-expects-to-reactivate-network-by-march-2-following-2m-user-wallet-attack-56637",
+   "https://blog.iota.org/seed-migration-tool-now-available-c253ccd9d23c"
   ]
  },
  {
@@ -4505,6 +4742,25 @@
    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20241121/south-korea-confirms-42-million-cryptocurrency-theft-by-north-korea-in-2019",
    "https://cointelegraph.com/news/upbit-hack-lazarus-south-korea-police",
    "https://www.koreajoongangdaily.com/news/2024-11-21/national/northKorea/North-Korea-confirmed-perpatrator-of-2019-Upbit-crypto-theft/2183181"
+  ]
+ },
+ {
+  "date": "2019-11-18",
+  "name": "Monero command-line wallet",
+  "who": "wallet",
+  "how": "supply_chain",
+  "chains": [
+   "Monero"
+  ],
+  "assets": "XMR",
+  "loss_usd": 7000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/monero-wallet-download-2019.html",
+  "sources": [
+   "https://www.securityweek.com/cryptocurrency-stealer-delivered-official-monero-website/",
+   "https://securityaffairs.com/94121/malware/monero-project-website-hacked.html",
+   "https://www.trendmicro.com/vinfo/gb/security/news/cybercrime-and-digital-threats/official-monero-website-compromised-delivers-coin-stealer-malware"
   ]
  },
  {
@@ -4744,6 +5000,24 @@
   ]
  },
  {
+  "date": "2018-03",
+  "name": "Ethereum programs open to the internet",
+  "who": "wallet",
+  "how": "signing",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "About 38,642 ETH",
+  "loss_usd": 20500000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/ethereum-open-nodes-2018.html",
+  "sources": [
+   "https://www.bleepingcomputer.com/news/security/hackers-stole-over-20-million-from-misconfigured-ethereum-clients/",
+   "https://securityaffairs.com/73436/digital-id/ethereum-scanning-port-8545.html"
+  ]
+ },
+ {
   "date": "2018-02",
   "name": "BitGrail",
   "who": "exchange",
@@ -4779,6 +5053,24 @@
    "https://fortune.com/2018/01/29/coincheck-japan-nem-hack/",
    "https://www.bankinfosecurity.com/japanese-cryptocurrency-exchange-suffers-530-million-theft-a-10613",
    "https://www.cyberscoop.com/un-report-accuses-north-korean-hackers-stealing-571-million-crytocurrency-exchanges/"
+  ]
+ },
+ {
+  "date": "2018-01-13",
+  "name": "BlackWallet",
+  "who": "wallet",
+  "how": "supply_chain",
+  "chains": [
+   "Stellar"
+  ],
+  "assets": "About 670,000 XLM",
+  "loss_usd": 400000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/blackwallet-2018.html",
+  "sources": [
+   "https://cointelegraph.com/news/blackwallet-hack-400k-in-stellar-stolen-hosting-provider-possibly-at-fault",
+   "https://securityaffairs.com/67753/cyber-crime/blackwallet-hacked-dns-hijacking.html"
   ]
  },
  {
@@ -4835,6 +5127,26 @@
   "sources": [
    "https://www.openzeppelin.com/news/on-the-parity-wallet-multisig-hack-405a8c12e8f7",
    "https://www.theregister.com/2017/07/20/us30_million_below_parity_ethereum_bug_leads_to_big_coin_heist/"
+  ]
+ },
+ {
+  "date": "2017-06",
+  "name": "Jaxx wallet",
+  "who": "wallet",
+  "how": "key",
+  "chains": [
+   "Ethereum",
+   "Ethereum Classic",
+   "Zcash"
+  ],
+  "assets": "ETH, ETC and ZEC",
+  "loss_usd": 400000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/jaxx-2017.html",
+  "sources": [
+   "https://cointelegraph.com/news/jaxx-wallet-vulnerability-users-report-400k-funds-thefts",
+   "https://vxlabs.com/2017/06/10/extracting-the-jaxx-12-word-wallet-backup-phrase/"
   ]
  },
  {
@@ -4916,6 +5228,25 @@
   ]
  },
  {
+  "date": "2014-12-08",
+  "name": "Blockchain.info web wallet (2014)",
+  "who": "wallet",
+  "how": "weak_key",
+  "chains": [
+   "Bitcoin"
+  ],
+  "assets": "About 255 BTC",
+  "loss_usd": 90000,
+  "recovered_usd": 90000,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/blockchain-info-2014.html",
+  "sources": [
+   "https://cointelegraph.com/news/white-hat-hacker-returns-missing-bitcoins-to-blockchaininfo",
+   "https://www.financemagnates.com/cryptocurrency/news/blockchain-info-hacker-johoe-returns-255-btc-says-1019-addresses-compromised/",
+   "https://www.financemagnates.com/cryptocurrency/news/white-hat-hacker-johoe-who-rescued-870-btc-is-computer-science-researcher-from-germany"
+  ]
+ },
+ {
   "date": "2014-02",
   "name": "Mt. Gox",
   "who": "exchange",
@@ -4932,6 +5263,44 @@
    "https://www.irs.gov/node/123336",
    "https://www.sophos.com/en-us/blog/history-revisited-us-doj-unseals-mt-gox-cybercrime-charges",
    "https://spectrum.ieee.org/the-mt-gox-bitcoin-debacle-an-update"
+  ]
+ },
+ {
+  "date": "2013-08-19",
+  "name": "Blockchain.info web wallet (2013)",
+  "who": "wallet",
+  "how": "weak_key",
+  "chains": [
+   "Bitcoin"
+  ],
+  "assets": "About 50 BTC",
+  "loss_usd": 5000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/blockchain-info-2013.html",
+  "sources": [
+   "https://www.csoonline.com/article/539680/malware-cybercrime-bitcoin-wallet-service-to-issue-refunds-after-users-39-funds-stolen.html",
+   "https://cointelegraph.com/news/blockchain-info-site-refunding-users-stolen-bitcoins"
+  ]
+ },
+ {
+  "date": "2013-08",
+  "name": "Bitcoin wallets for Android",
+  "who": "wallet",
+  "how": "weak_key",
+  "chains": [
+   "Bitcoin"
+  ],
+  "assets": "More than 55 BTC",
+  "loss_usd": 5700,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/android-bitcoin-wallets-2013.html",
+  "sources": [
+   "https://android-developers.googleblog.com/2013/08/some-securerandom-thoughts.html",
+   "https://www.theregister.com/2013/08/12/android_bug_batters_bitcoin_wallets/",
+   "https://thehackernews.com/2013/08/hacking-bitcoin-android-vulnerability-digital-wallets.html",
+   "https://siliconangle.com/2013/08/16/android-crypto-prng-flaw-aided-bitcoin-thieves-google-releases-patch/"
   ]
  },
  {

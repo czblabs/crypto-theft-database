@@ -7,22 +7,23 @@
 <!-- table -->
 | 年份 | 起数 | 损失 | 已归还 | 最大的一起 |
 |---|---:|---:|---:|---|
-| 2026 | 65 | $8.83B | $463.4M | [Binance](https://czb.com/hacks/binance-2026.html) $6.34B |
-| 2025 | 32 | $3.03B | $284.0M | [Bybit](https://czb.com/hacks/bybit-2025.html) $1.50B |
-| 2024 | 36 | $2.07B | $190.1M | [DMM Bitcoin](https://czb.com/hacks/dmm-bitcoin-2024.html) $308.0M |
-| 2023 | 24 | $1.48B | $211.1M | [Mixin Network](https://czb.com/hacks/mixin-network-2023.html) $200.0M |
-| 2022 | 34 | $3.49B | $290.8M | [Ronin Network](https://czb.com/hacks/ronin-network-2022.html) $625.0M |
+| 2026 | 68 | $8.83B | $463.4M | [Binance](https://czb.com/hacks/binance-2026.html) $6.34B |
+| 2025 | 33 | $3.04B | $284.0M | [Bybit](https://czb.com/hacks/bybit-2025.html) $1.50B |
+| 2024 | 37 | $2.07B | $190.1M | [DMM Bitcoin](https://czb.com/hacks/dmm-bitcoin-2024.html) $308.0M |
+| 2023 | 27 | $1.49B | $211.1M | [Mixin Network](https://czb.com/hacks/mixin-network-2023.html) $200.0M |
+| 2022 | 38 | $3.50B | $290.8M | [Ronin Network](https://czb.com/hacks/ronin-network-2022.html) $625.0M |
 | 2021 | 31 | $2.18B | $641.2M | [Poly Network](https://czb.com/hacks/poly-network-2021.html) $611.0M |
 | 2020 | 5 | $3.84B | $266.9M | [LuBian mining pool](https://czb.com/hacks/lubian-mining-pool-2020.html) $3.50B |
-| 2019 | 6 | $151.9M | $2.7M | [Upbit](https://czb.com/hacks/upbit-2019.html) $41.5M |
-| 2018 | 9 | $1.10B | $14.0M | [Coincheck](https://czb.com/hacks/coincheck-2018.html) $532.6M |
-| 2017 | 3 | $93.9M | – | [NiceHash](https://czb.com/hacks/nicehash-2017.html) $63.9M |
+| 2019 | 7 | $151.9M | $2.7M | [Upbit](https://czb.com/hacks/upbit-2019.html) $41.5M |
+| 2018 | 11 | $1.12B | $14.0M | [Coincheck](https://czb.com/hacks/coincheck-2018.html) $532.6M |
+| 2017 | 4 | $94.3M | – | [NiceHash](https://czb.com/hacks/nicehash-2017.html) $63.9M |
 | 2016 | 3 | $123.0M | $50.1M | [Bitfinex](https://czb.com/hacks/bitfinex-2016.html) $71.0M |
 | 2015 | 1 | $5.2M | – | [Bitstamp](https://czb.com/hacks/bitstamp-2015.html) $5.2M |
-| 2014 | 1 | $500.0M | – | [Mt. Gox](https://czb.com/hacks/mt-gox-2014.html) $500.0M |
+| 2014 | 2 | $500.1M | $90K | [Mt. Gox](https://czb.com/hacks/mt-gox-2014.html) $500.0M |
+| 2013 | 2 | $11K | – | [Bitcoin wallets for Android](https://czb.com/hacks/android-bitcoin-wallets-2013.html) $6K |
 | 2012 | 2 | $250K | – | [Bitfloor](https://czb.com/hacks/bitfloor-2012.html) $250K |
 | 2011 | 1 | – | – | [Mt. Gox](https://czb.com/hacks/mt-gox-2011.html) – |
-| **合计** | **253** | **$26.88B** | **$2.41B** | |
+| **合计** | **272** | **$26.94B** | **$2.41B** | |
 <!-- /table -->
 
 损失按出事时的美元价值计算。各年收录的细致程度不同，见「局限」。
