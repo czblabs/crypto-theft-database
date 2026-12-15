@@ -69,7 +69,8 @@
   "page": "https://czb.com/en/hacks/hydration-2026.html",
   "sources": [
    "https://blocksec.com/blog/apechain-ctc-chain-hydration-exploits",
-   "https://observatorioblockchain.com/en/defi/hydration-exploit-oraculo-wormhole/"
+   "https://observatorioblockchain.com/en/defi/hydration-exploit-oraculo-wormhole/",
+   "https://hydration.subsquare.io/referenda/471"
   ]
  },
  {
@@ -89,7 +90,9 @@
   "sources": [
    "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m",
    "https://unchainedcrypto.com/apechain-paused-after-hacker-exploits-yield-bug-to-steal-138m-ape/",
-   "https://cryptobriefing.com/yuga-labs-apechain-restart-after-exploit/"
+   "https://cryptobriefing.com/yuga-labs-apechain-restart-after-exploit/",
+   "https://www.kucoin.com/blog/yuga-labs-restarts-apechain-governance-removes-130m-ape",
+   "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks"
   ]
  },
  {
@@ -210,7 +213,8 @@
   "sources": [
    "https://bitquery.io/investigations/xmr1-hyperliquid-hack",
    "https://www.theblock.co/news/defi/2026-11-20-wagyus-xmr1-wrapped-monero-plunges-99-after-13-million-hack-founder-promises-refunds-444747",
-   "https://decrypt.co/383732/wrapped-monero-token-collapses-99-after-13-million-hack-blamed-on-web-host"
+   "https://decrypt.co/383732/wrapped-monero-token-collapses-99-after-13-million-hack-blamed-on-web-host",
+   "https://techflowpost.com/en-US/article/35642/hyperliquid-wagyu-bridge-reboots-after-13m-private-key-loss"
   ]
  },
  {
@@ -788,7 +792,8 @@
    "https://cryptoslate.com/how-coldcards-112-million-bitcoin-exploit-slipped-past-15-security-reviews/",
    "https://decrypt.co/375656/coldcard-bitcoin-thefts-slow-losses-top-150-million",
    "https://www.halborn.com/blog/post/explained-the-coldcard-hack-july-2026",
-   "https://www.galaxy.com/insights/research/your-keys-not-your-coins-coldcard-wallets-hacked-for-130m-and-counting"
+   "https://www.galaxy.com/insights/research/your-keys-not-your-coins-coldcard-wallets-hacked-for-130m-and-counting",
+   "https://decrypt.co/383930/coldcard-bitcoin-exploit-how-hidden-flaw-survived-years-audits"
   ]
  },
  {
@@ -1710,7 +1715,9 @@
   "page": "https://czb.com/en/hacks/resupply-2025.html",
   "sources": [
    "https://www.theblock.co/news/ecosystems/2025-06-26-resupply-exploited-blocksec-359764",
-   "https://decrypt.co/327148/hacker-drained-9-6-million-from-defi-stablecoin-protocol-resupply"
+   "https://decrypt.co/327148/hacker-drained-9-6-million-from-defi-stablecoin-protocol-resupply",
+   "https://gov.yearn.fi/t/yip-86-resupply-bad-debt-repayment-loan/14516",
+   "https://www.theblock.co/post/360226/resupply-six-million-burn"
   ]
  },
  {
@@ -1826,7 +1833,8 @@
   "page": "https://czb.com/en/hacks/elderly-us-holder-btc-2025.html",
   "sources": [
    "https://www.theblock.co/post/352572/zachxbt-says-330-million-bitcoin-theft-victim-is-an-elderly-person-in-us",
-   "https://cointelegraph.com/news/elderly-us-victim-loses-330m-bitcoin-in-social-engineering-theft"
+   "https://cointelegraph.com/news/elderly-us-victim-loses-330m-bitcoin-in-social-engineering-theft",
+   "https://www.theblock.co/post/352987/zachxbt-says-bitcoiner-millions-stolen-crypto-frozen-binance"
   ]
  },
  {
@@ -2295,7 +2303,8 @@
    "https://www.bleepingcomputer.com/news/legal/hackers-linked-to-14m-holograph-crypto-heist-arrested-in-italy/",
    "https://cryptobriefing.com/holograph-employee-sentenced-hlg-token-mint/",
    "https://crypto.news/former-holograph-employee-sentenced-14m-hlg-theft/",
-   "https://forklog.com/en/former-holograph-employee-sentenced-to-five-years-for-stealing-1-billion-hlg-tokens/"
+   "https://forklog.com/en/former-holograph-employee-sentenced-to-five-years-for-stealing-1-billion-hlg-tokens/",
+   "https://www.cryptotimes.io/2024/08/15/eu-authorities-nab-suspects-in-14-million-holograph-heist/"
   ]
  },
  {
@@ -2430,7 +2439,8 @@
   "page": "https://czb.com/en/hacks/dmm-bitcoin-2024.html",
   "sources": [
    "https://www.securityweek.com/fbi-blames-north-korea-for-308m-cryptocurrency-hack-as-losses-surge-in-2024/",
-   "https://cointelegraph.com/news/fbi-reveals-dmm-crypto-hack-300m-north-korea"
+   "https://cointelegraph.com/news/fbi-reveals-dmm-crypto-hack-300m-north-korea",
+   "https://www.theblock.co/post/305364/tether-blacklists-14-million-from-lazarus-connected-dmm-bitcoin-hack"
   ]
  },
  {
