@@ -1,0 +1,22 @@
+name: Update data
+on:
+  schedule:
+    - cron: "23 5 * * 1"   # Mondays 05:23 UTC, after the weekly review on czb.com
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update.py
+      - name: Commit when something changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update data $(date -u +%F)"
+          git push

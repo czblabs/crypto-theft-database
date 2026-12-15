@@ -1,0 +1,94 @@
+# Crypto Theft Database
+
+Major thefts of crypto assets since 2011: who was robbed, how it was done, how much was lost, how much came back, and at least two public sources for every case.
+
+[中文说明](README.zh-CN.md) · [Browse the cases](https://czb.com/en/hacks.html) · [2026 report](https://czb.com/en/hacks/report-2026.html)
+
+<!-- table -->
+| Year | Cases | Lost | Returned | Largest case |
+|---|---:|---:|---:|---|
+| 2026 | 65 | $8.78B | $287.5M | [Binance](https://czb.com/en/hacks/binance-2026.html) $6.34B |
+| 2025 | 25 | $2.83B | $199.0M | [Bybit](https://czb.com/en/hacks/bybit-2025.html) $1.50B |
+| 2024 | 24 | $1.75B | $143.4M | [DMM Bitcoin](https://czb.com/en/hacks/dmm-bitcoin-2024.html) $308.0M |
+| 2023 | 22 | $1.44B | $200.8M | [Mixin Network](https://czb.com/en/hacks/mixin-network-2023.html) $200.0M |
+| 2022 | 19 | $3.14B | $106.8M | [Ronin Network](https://czb.com/en/hacks/ronin-network-2022.html) $625.0M |
+| 2021 | 16 | $1.59B | $611.0M | [Poly Network](https://czb.com/en/hacks/poly-network-2021.html) $611.0M |
+| 2020 | 5 | $3.84B | $266.9M | [LuBian mining pool](https://czb.com/en/hacks/lubian-mining-pool-2020.html) $3.50B |
+| 2019 | 6 | $156.2M | – | [Upbit](https://czb.com/en/hacks/upbit-2019.html) $41.5M |
+| 2018 | 7 | $837.8M | – | [Coincheck](https://czb.com/en/hacks/coincheck-2018.html) $532.6M |
+| 2017 | 3 | $93.9M | – | [NiceHash](https://czb.com/en/hacks/nicehash-2017.html) $63.9M |
+| 2016 | 3 | $123.0M | $50.0M | [Bitfinex](https://czb.com/en/hacks/bitfinex-2016.html) $71.0M |
+| 2015 | 1 | $5.2M | – | [Bitstamp](https://czb.com/en/hacks/bitstamp-2015.html) $5.2M |
+| 2014 | 1 | $500.0M | – | [Mt. Gox](https://czb.com/en/hacks/mt-gox-2014.html) $500.0M |
+| 2012 | 2 | $250K | – | [Bitfloor](https://czb.com/en/hacks/bitfloor-2012.html) $250K |
+| 2011 | 1 | – | – | [Mt. Gox](https://czb.com/en/hacks/mt-gox-2011.html) – |
+| **All** | **200** | **$25.08B** | **$1.87B** | |
+<!-- /table -->
+
+Losses are in US dollars at the time of the theft. A year's number depends on how thoroughly that year was covered (see *Limits*).
+
+## Files
+
+| File | Content |
+|---|---|
+| `data/incidents.csv` | One row per case, UTF-8 |
+| `data/incidents.json` | The same, with `chains` and `sources` as lists and empty values as `null` |
+
+A scheduled job copies the current data from czb.com every Monday.
+
+## Fields
+
+| Field | Meaning |
+|---|---|
+| `date` | Day of the theft (UTC), `YYYY-MM-DD`, or `YYYY-MM` when the day is not known |
+| `name` | The victim |
+| `who` | Type of victim, see below |
+| `how` | Way in, see below |
+| `chains` | Blockchains the assets were taken from |
+| `assets` | What was taken, when published |
+| `loss_usd` | Loss in US dollars; empty when nobody has published a total |
+| `recovered_usd` | Publicly reported as returned. Frozen funds that were not returned are not counted |
+| `attribution` | Who did it, only where an agency, a firm or the victim said so publicly, and who says it |
+| `page` | Case page with the story, what happened next and notes on the amount |
+| `sources` | Links to the reports used |
+
+**`who`**: `exchange`, `bridge` (cross-chain bridge), `defi` (DeFi protocol), `wallet` (wallet products and their users), `individual` (one holder), `service` (other company), `chain` (a blockchain or token).
+
+**`how`**
+
+| Value | Meaning |
+|---|---|
+| `key` | Private keys stolen |
+| `signing` | Keys stayed safe, but a signer or signing system approved a manipulated transaction |
+| `contract` | Bug in a smart contract |
+| `oracle` | Price manipulation |
+| `governance` | Hostile proposal or vote |
+| `supply_chain` | Tampered software, device or website |
+| `phishing` | Phishing and social engineering |
+| `weak_key` | Keys or signatures made with weak randomness |
+| `insider` | Someone inside |
+| `unknown` | Cause not published |
+
+## What counts
+
+Someone moved another party's assets without permission. Bankruptcies, exit scams, Ponzi schemes and price crashes are left out. When sources disagree on an amount, the case page says which one is used and why.
+
+## Limits
+
+- The list is not complete. Small, undisclosed and very recent thefts may be missing.
+- 2026 includes many cases of one or two million dollars; earlier years are mostly large cases. Compare years only for cases above $10 million.
+- Cases added automatically that no editor has read yet are not in these files.
+
+## Cite
+
+> CZB, *Crypto Theft Database*, https://czb.com/en/hacks.html, accessed YYYY-MM-DD.
+
+GitHub's "Cite this repository" button gives APA and BibTeX.
+
+## Corrections
+
+Open an issue with a source, or write to editor@czb.com.
+
+## License
+
+Data and text: [CC BY 4.0](LICENSE). Use it for anything, with credit to CZB and a link to https://czb.com/en/hacks.html. The linked reports belong to their publishers.

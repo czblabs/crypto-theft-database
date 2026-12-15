@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "Crypto Theft Database"
+authors:
+  - name: "CZB"
+    website: "https://czb.com/"
+url: "https://czb.com/en/hacks.html"
+license: CC-BY-4.0
+abstract: "Major thefts of crypto assets since 2011 by victim, method, loss and recovery, with public sources for every case."
+keywords: [cryptocurrency, theft, security incidents, blockchain, exchange hacks]
