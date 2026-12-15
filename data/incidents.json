@@ -621,14 +621,15 @@
   "assets": "Hot and warm wallet assets including ETH, XRP, USDT, USDC, AVAX, BNB, ZEC and TRX",
   "loss_usd": 387500000,
   "recovered_usd": null,
-  "attribution": "North Korea, per Chainalysis; Elliptic calls a link highly likely. Bitget CEO Gracy Chen also suspects it, but said at the time that the attacker had not been identified",
+  "attribution": "North Korea, per Chainalysis; Elliptic calls a link highly likely, and TRM Labs counts it as North Korean without calling that definitive. Bitget CEO Gracy Chen also suspects it, but said at the time that the attacker had not been identified",
   "page": "https://czb.com/en/hacks/bitget-2026.html",
   "sources": [
    "https://www.insurancejournal.com/news/international/2026/09/25/886838.htm",
    "https://theblock.co/news/markets/2026-09-24-more-than-170-million-in-crypto-moves-from-bitget-wallets-unidentified-address-416345",
    "https://decrypt.co/379350/bitget-hack-387m-what-happened-why-north-korea-suspect",
    "https://thedefiant.io/news/hacks/bitget-raises-hack-estimate-to-387-5-million-as-token-accounting-widens",
-   "https://decrypt.co/380005/chainalysis-ai-87m-bitget-hack-north-korea"
+   "https://decrypt.co/380005/chainalysis-ai-87m-bitget-hack-north-korea",
+   "https://www.trmlabs.com/resources/blog/north-korea-has-stolen-usd-128-billion-in-crypto-usd-74-billion-of-it-in-2026"
   ]
  },
  {
@@ -840,11 +841,12 @@
   "assets": "About 24.15 million USDC",
   "loss_usd": 24150000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (UNC4899, also called TraderTraitor), per AFX's own investigation (July 2026)",
   "page": "https://czb.com/en/hacks/afx-bridge-2026.html",
   "sources": [
    "https://theblock.co/news/defi/2026-07-22-arbitrum-protocol-afx-trade-exploit-409482",
-   "https://www.halborn.com/blog/post/explained-the-afxbridge-hack-july-2026"
+   "https://www.halborn.com/blog/post/explained-the-afxbridge-hack-july-2026",
+   "https://en.cryptonomist.ch/2026/07/31/afx-bridge-exploit-recovery/"
   ]
  },
  {
@@ -975,13 +977,15 @@
   "assets": "H tokens from more than 17 Safe wallets, plus 100M extra H minted on BSC",
   "loss_usd": 36000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Hackers linked to North Korea, per Quantstamp, which investigated the theft for the project (June 2026); some researchers still doubted the link",
   "page": "https://czb.com/en/hacks/humanity-protocol-2026.html",
   "sources": [
    "https://www.theblock.co/news/ecosystems/2026-06-08-humanity-protocol-exploit-404053",
    "https://cointelegraph.com/news/humanity-h-token-tanks-85-following-30m-private-key-compromise",
    "https://thedefiant.io/news/hacks/humanity-protocol-36m-hack-private-key-foundation-laptop",
-   "https://www.theblock.co/news/ecosystems/2026-07-02-humanity-protocol-repositions-toward-enterprise-ai-after-36-million-hack-founder-says-407049"
+   "https://www.theblock.co/news/ecosystems/2026-07-02-humanity-protocol-repositions-toward-enterprise-ai-after-36-million-hack-founder-says-407049",
+   "https://cointelegraph.com/news/humanity-protocol-hack-linked-north-korean-actors-quantstamp",
+   "https://crypto.news/humanity-protocol-blames-north-korea-linked-hackers-for-36m-theft/"
   ]
  },
  {
@@ -1429,11 +1433,12 @@
   "assets": "Crypto assets of one independent solver, on several chains",
   "loss_usd": 11000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Not settled. zeroShadow, the firm Garden hired, said the way the money was laundered matches other attacks by a North Korea-linked group",
   "page": "https://czb.com/en/hacks/garden-finance-2025.html",
   "sources": [
    "https://www.theregister.com/2025/10/31/attackers_dig_up_11m_in",
-   "https://decrypt.co/356301/garden-finance-shares-forensic-finding-s-security-breach-limited-to-solver-layer"
+   "https://decrypt.co/356301/garden-finance-shares-forensic-finding-s-security-breach-limited-to-solver-layer",
+   "https://www.theblock.co/press-releases/387636/garden-finance-shares-forensic-findings-security-breach-limited-to-solver-layer"
   ]
  },
  {
@@ -1507,11 +1512,13 @@
   "assets": "Crypto payments redirected by a clipper",
   "loss_usd": null,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (BlueNoroff), per Amazon's threat researchers, with medium confidence (July 2026)",
   "page": "https://czb.com/en/hacks/npm-chalk-debug-2025.html",
   "sources": [
    "https://blog.checkpoint.com/crypto/the-great-npm-heist-september-2025/",
-   "https://www.theregister.com/2025/09/08/dev_falls_for_phishing_email/"
+   "https://www.theregister.com/2025/09/08/dev_falls_for_phishing_email/",
+   "https://techradar.com/pro/security/amazon-flags-a-north-korean-hacker-group-as-being-behind-the-surge-in-open-source-supply-chain-attacks",
+   "https://labs.cloudsecurityalliance.org/research/csa-research-note-npm-supply-chain-sapphire-sleet-20260802-c/"
   ]
  },
  {
@@ -1525,11 +1532,13 @@
   "assets": "About 192,600 SOL from the Solana Earn programme",
   "loss_usd": 41000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea, per the Multilateral Sanctions Monitoring Team of 11 governments including the US, Japan and South Korea (October 2025); the security researcher Taylor Monahan disagrees",
   "page": "https://czb.com/en/hacks/swissborg-2025.html",
   "sources": [
    "https://www.theblock.co/news/ecosystems/2025-09-10-kiln-exits-ethereum-validators-370141",
-   "https://cointelegraph.com/news/swissborg-hacked-41m-sol-api-compromise"
+   "https://cointelegraph.com/news/swissborg-hacked-41m-sol-api-compromise",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf",
+   "https://protos.com/chart-north-korea-stole-2-8b-in-crypto-hacks-since-2024-report/"
   ]
  },
  {
@@ -1586,11 +1595,12 @@
   "assets": "Assets from hot wallets across seven chains",
   "loss_usd": 48000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea, according to the security researcher Taylor Monahan (October 2025); we found nobody else who has said so",
   "page": "https://czb.com/en/hacks/btcturk-2025.html",
   "sources": [
    "https://www.halborn.com/blog/post/explained-the-btcturk-hack-august-2025",
-   "https://cryptoslate.com/btcturk-hack-sees-48-million-in-crypto-vanish-from-hot-wallets/"
+   "https://cryptoslate.com/btcturk-hack-sees-48-million-in-crypto-vanish-from-hot-wallets/",
+   "https://protos.com/chart-north-korea-stole-2-8b-in-crypto-hacks-since-2024-report/"
   ]
  },
  {
@@ -1627,13 +1637,14 @@
   "assets": "4,443 ETH and 155,830 SOL",
   "loss_usd": 44000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Cyvers suspects North Korea (Lazarus Group) because the pattern matches the WazirX theft; nobody has confirmed it",
   "page": "https://czb.com/en/hacks/coindcx-2025.html",
   "sources": [
    "https://techcrunch.com/2025/07/21/indian-crypto-exchange-coindcx-confirms-44-million-stolen-during-hack",
    "https://www.theblock.co/amp/post/363479/coindcx-ceo-blames-server-breach-for-44-million-exploit-indian-firm-will-cover-losses",
    "https://www.theblock.co/news/markets/2025-07-31-coindcx-employee-arrested-police-crypto-theft-364993",
-   "https://cointelegraph.com/news/coindcx-hack-employee-arrested-44m-crypto-theft"
+   "https://cointelegraph.com/news/coindcx-hack-employee-arrested-44m-crypto-theft",
+   "https://cryptonews.com/news/lazarus-group-behind-44m-coindcx-heist-cyvers/"
   ]
  },
  {
@@ -1649,11 +1660,13 @@
   "assets": "120 BTC, 350 ETH, 1,800 SOL, about 8.54 million USDT and smaller amounts of DOGE, SHIB and CELR",
   "loss_usd": 27000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (TraderTraitor), per the Multilateral Sanctions Monitoring Team of 11 governments including the US, Japan and South Korea (October 2025)",
   "page": "https://czb.com/en/hacks/bigone-2025.html",
   "sources": [
    "https://www.theblock.co/news/regulation/2025-07-16-bigone-hack-362814",
-   "https://www.halborn.com/blog/post/explained-the-big-one-hack-july-2025"
+   "https://www.halborn.com/blog/post/explained-the-big-one-hack-july-2025",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf",
+   "https://www.elliptic.co/insights/binance-largest-hack-in-history/"
   ]
  },
  {
@@ -1782,11 +1795,12 @@
   "assets": "Assets in an old hot wallet",
   "loss_usd": 11500000,
   "recovered_usd": null,
-  "attribution": "North Korea (Lazarus Group), according to BitoPro's own investigation",
+  "attribution": "North Korea, per the Multilateral Sanctions Monitoring Team of 11 governments including the US, Japan and South Korea (October 2025) and BitoPro's own investigation",
   "page": "https://czb.com/en/hacks/bitopro-2025.html",
   "sources": [
    "https://www.bleepingcomputer.com/news/security/bitopro-exchange-links-lazarus-hackers-to-11-million-crypto-heist/",
-   "https://fortune.com/crypto/2025/06/03/taiwanese-crypto-exchange-bitopro-confirms-hack/"
+   "https://fortune.com/crypto/2025/06/03/taiwanese-crypto-exchange-bitopro-confirms-hack/",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf"
   ]
  },
  {
@@ -1914,13 +1928,14 @@
   "assets": "Hot wallet assets across 16 blockchains, including at least $16M SOL, $12M XRP and $5M BTC",
   "loss_usd": 70000000,
   "recovered_usd": null,
-  "attribution": "North Korea (Lazarus Group), per on-chain investigator ZachXBT, who tied the thief's wallets to those of the Bybit theft; not an official finding",
+  "attribution": "North Korea (TraderTraitor), per the Multilateral Sanctions Monitoring Team of 11 governments including the US, Japan and South Korea (October 2025); ZachXBT had found the money mixed with funds from Bybit",
   "page": "https://czb.com/en/hacks/phemex-2025.html",
   "sources": [
    "https://www.securityweek.com/hackers-drain-over-85-million-from-crypto-exchange-phemex/",
    "https://www.theblock.co/post/336754/north-korea-hack-group-possibly-behind-70-million-phemex-exploit-experts-say",
    "https://www.halborn.com/blog/post/explained-the-phemex-hack-january-2025",
-   "https://cointelegraph.com/news/lazarus-group-consolidates-bybit-phemex-hacker-wallet"
+   "https://cointelegraph.com/news/lazarus-group-consolidates-bybit-phemex-hacker-wallet",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf"
   ]
  },
  {
@@ -1991,11 +2006,12 @@
   "assets": "BTC, ETH and SOL from hot wallets",
   "loss_usd": 13700000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (CryptoCore), per the Multilateral Sanctions Monitoring Team of 11 governments including the US, Japan and South Korea (October 2025)",
   "page": "https://czb.com/en/hacks/m2-2024.html",
   "sources": [
    "https://cointelegraph.com/news/m2-crypto-exchange-hacked-13-m-funds-restored",
-   "https://www.quillaudits.com/blog/hack-analysis/m2-crypto-exchange-exploit"
+   "https://www.quillaudits.com/blog/hack-analysis/m2-crypto-exchange-exploit",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf"
   ]
  },
  {
@@ -2085,13 +2101,15 @@
   "assets": "ETH, BNB, USDT and many other tokens from hot wallets",
   "loss_usd": 52000000,
   "recovered_usd": null,
-  "attribution": "North Korea (Lazarus Group), suspected: ZachXBT tied addresses from this theft to the wallets of the Bybit theft; not an official finding",
+  "attribution": "North Korea (TraderTraitor), per the Multilateral Sanctions Monitoring Team of 11 governments including the US, Japan and South Korea (October 2025); ZachXBT had traced Bybit funds to wallets from this theft",
   "page": "https://czb.com/en/hacks/bingx-2024.html",
   "sources": [
    "https://www.halborn.com/blog/post/explained-the-bingx-hack-september-2024",
    "https://www.theblock.co/post/317448/crypto-exchange-bingx-faces-an-estimated-43-million-security-exploit-peckshield",
    "https://securityaffairs.com/168703/uncategorized/hackers-stole-44m-from-bingx.html",
-   "https://www.csoonline.com/article/3831315/bybits-1-5b-hack-linked-to-north-koreas-lazarus-group.html"
+   "https://www.csoonline.com/article/3831315/bybits-1-5b-hack-linked-to-north-koreas-lazarus-group.html",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf",
+   "https://techcrunch.com/2025/02/24/researchers-accuse-north-korea-of-1-4-billion-bybit-crypto-heist"
   ]
  },
  {
@@ -2105,11 +2123,12 @@
   "assets": "Various cryptocurrencies from hot wallets",
   "loss_usd": 22000000,
   "recovered_usd": null,
-  "attribution": "North Korea (Lazarus Group), suspected by Cyvers; Indodax has not attributed the attack",
+  "attribution": "North Korea (TraderTraitor), per the Multilateral Sanctions Monitoring Team of 11 governments including the US, Japan and South Korea (October 2025); Indodax has not named anyone",
   "page": "https://czb.com/en/hacks/indodax-2024.html",
   "sources": [
    "https://cointelegraph.com/news/indodax-crypto-exchange-hacked-22-million-loss",
-   "https://coinmarketcap.com/academy/article/indodax-crypto-exchange-suffers-major-hack-over-dollar22-million-in-losses"
+   "https://coinmarketcap.com/academy/article/indodax-crypto-exchange-suffers-major-hack-over-dollar22-million-in-losses",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf"
   ]
  },
  {
@@ -2238,11 +2257,13 @@
   "assets": "Ten hot wallets, mostly AVAX",
   "loss_usd": 55000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (TraderTraitor), per the Multilateral Sanctions Monitoring Team of 11 governments including the US, Japan and South Korea (October 2025); the security researcher Taylor Monahan disagrees and ties it to Russia",
   "page": "https://czb.com/en/hacks/btcturk-2024.html",
   "sources": [
    "https://www.theblock.co/post/301340/binance-freezes-5-million-in-funds-looted-from-btcturk-after-alleged-54-million-hack-of-turkish-exchange",
-   "https://halborn.com/blog/post/explained-the-btc-turk-hack-june-2024"
+   "https://halborn.com/blog/post/explained-the-btc-turk-hack-june-2024",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf",
+   "https://protos.com/chart-north-korea-stole-2-8b-in-crypto-hacks-since-2024-report/"
   ]
  },
  {
@@ -2275,11 +2296,13 @@
   "assets": "ETH, stablecoins and other tokens",
   "loss_usd": 19500000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (TraderTraitor), per the Multilateral Sanctions Monitoring Team of 11 governments including the US, Japan and South Korea (October 2025); the security researcher Taylor Monahan disagrees",
   "page": "https://czb.com/en/hacks/uwu-lend-2024.html",
   "sources": [
    "https://cointelegraph.com/news/uwu-lend-second-hack-20m-reimbursement",
-   "https://cryptoslate.com/hacker-drains-19-5-million-from-uwu-lend-in-price-oracle-exploit/"
+   "https://cryptoslate.com/hacker-drains-19-5-million-from-uwu-lend-in-price-oracle-exploit/",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf",
+   "https://protos.com/chart-north-korea-stole-2-8b-in-crypto-hacks-since-2024-report/"
   ]
  },
  {
@@ -2299,7 +2322,8 @@
   "sources": [
    "https://crypto.news/lazarus-23m-crypto-theft-silenced-a-british-start-up/",
    "https://cointelegraph.com/news/lykke-crypto-exchange-acknowledges-hack-halting-withdrawals",
-   "https://www.dlnews.com/articles/defi/little-known-crypto-exchange-suffers-22-million-dollar-hack/"
+   "https://www.dlnews.com/articles/defi/little-known-crypto-exchange-suffers-22-million-dollar-hack/",
+   "https://assets.publishing.service.gov.uk/media/687e6362791bb4d8c309a06e/OFSI_Cryptoassets_Threat_Assessment.pdf"
   ]
  },
  {
@@ -2352,11 +2376,12 @@
   "assets": "Mostly USDC and other tokens on BNB Chain, plus about $2 million of STX",
   "loss_usd": 4300000,
   "recovered_usd": null,
-  "attribution": "North Korea (Lazarus Group), per ALEX Lab's own statement citing on-chain evidence and ZachXBT",
+  "attribution": "North Korea (CryptoCore), per the Multilateral Sanctions Monitoring Team of 11 governments including the US, Japan and South Korea (October 2025); ALEX Lab itself named the Lazarus Group in June 2024",
   "page": "https://czb.com/en/hacks/alex-bridge-2024.html",
   "sources": [
    "https://www.certik.com/resources/blog/alex",
-   "https://www.theblock.co/post/301722/bitcoin-defi-alex-lab-lazarus"
+   "https://www.theblock.co/post/301722/bitcoin-defi-alex-lab-lazarus",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf"
   ]
  },
  {
@@ -2450,11 +2475,13 @@
   "assets": "About 3,479 ETH of user collateral",
   "loss_usd": 12000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea, per the Multilateral Sanctions Monitoring Team of 11 governments including the US, Japan and South Korea (October 2025); the security researcher Taylor Monahan disagrees",
   "page": "https://czb.com/en/hacks/prisma-finance-2024.html",
   "sources": [
    "https://www.certik.com/blog/prisma-finance-incident-analysis",
-   "https://hackmd.io/@PrismaRisk/PostMortem0328"
+   "https://hackmd.io/@PrismaRisk/PostMortem0328",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf",
+   "https://protos.com/chart-north-korea-stole-2-8b-in-crypto-hacks-since-2024-report/"
   ]
  },
  {
@@ -2468,12 +2495,13 @@
   "assets": "More than 17,400 ETH",
   "loss_usd": 62500000,
   "recovered_usd": 62500000,
-  "attribution": "A former developer on the Munchables team; ZachXBT linked the developer's alias to a suspected North Korean developer, which is unverified",
+  "attribution": "A former developer on the Munchables team, probably a North Korean IT worker according to a private firm cited by the Multilateral Sanctions Monitoring Team (October 2025); ZachXBT had suspected the same",
   "page": "https://czb.com/en/hacks/munchables-2024.html",
   "sources": [
    "https://cointelegraph.com/news/munchables-hacker-returns-ether-without-ransom",
    "https://decrypt.co/223644/blast-nft-game-munchables-recovers-62-million-exploit",
-   "https://www.halborn.com/blog/post/explained-the-munchables-hack-march-2024"
+   "https://www.halborn.com/blog/post/explained-the-munchables-hack-march-2024",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf"
   ]
  },
  {
@@ -2495,6 +2523,25 @@
   ]
  },
  {
+  "date": "2024-03-13",
+  "name": "NFPrompt",
+  "who": "defi",
+  "how": "key",
+  "chains": [
+   "BNB Chain"
+  ],
+  "assets": "NFP tokens",
+  "loss_usd": 10400000,
+  "recovered_usd": null,
+  "attribution": "North Korea (CryptoCore), per the Multilateral Sanctions Monitoring Team of 11 governments including the US, Japan and South Korea (October 2025)",
+  "page": "https://czb.com/en/hacks/nfprompt-2024.html",
+  "sources": [
+   "https://cointelegraph.com/news/binance-incubated-nfprompt-hacker-loss",
+   "https://www.certik.com/blog/private-key-compromises",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf"
+  ]
+ },
+ {
   "date": "2024-02-09",
   "name": "PlayDapp",
   "who": "service",
@@ -2505,11 +2552,12 @@
   "assets": "1.79 billion newly minted PLA tokens",
   "loss_usd": 290000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (TraderTraitor), per the Multilateral Sanctions Monitoring Team of 11 governments including the US, Japan and South Korea (October 2025)",
   "page": "https://czb.com/en/hacks/playdapp-2024.html",
   "sources": [
    "https://www.elliptic.co/insights/crypto-gaming-platform-playdapp-suffers-290-million-breach/",
-   "https://www.theblock.co/news/regulation/2024-02-13-crypto-gaming-platform-playdapp-loses-290-million-worth-of-tokens-in-two-exploits-elliptic-277334"
+   "https://www.theblock.co/news/regulation/2024-02-13-crypto-gaming-platform-playdapp-loses-290-million-worth-of-tokens-in-two-exploits-elliptic-277334",
+   "https://www.mofa.go.jp/mofaj/files/100922718.pdf"
   ]
  },
  {
@@ -2598,11 +2646,13 @@
   "assets": "About 26,741 ETH, 230.8 wBTC, and about $50 million of USDT, USDC and DAI",
   "loss_usd": 81500000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Not settled. Ozys, the company behind Orbit, said it was looking into North Korea (Lazarus Group), and a UN panel of experts lists it among suspected North Korean thefts (March 2024)",
   "page": "https://czb.com/en/hacks/orbit-chain-2023.html",
   "sources": [
    "https://www.coindesk.com/business/2024/01/02/orbit-chain-loses-81m-in-cross-chain-bridge-exploit/",
-   "https://www.theblock.co/post/269842"
+   "https://www.theblock.co/post/269842",
+   "https://www.theblock.co/post/274411/orbit-bridge-firewall-sabotage-exploit",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
@@ -2658,11 +2708,13 @@
   "assets": "ETH, USDT, USDC, HBTC",
   "loss_usd": 111000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (Lazarus Group), per Elliptic (March 2024); a UN panel of experts also lists it among suspected North Korean thefts",
   "page": "https://czb.com/en/hacks/heco-bridge-2023.html",
   "sources": [
    "https://www.certik.com/blog/heco-bridge-exploit",
-   "https://www.theblock.co/amp/post/284107/heco-bridge-exploiters-launder-145-million-usd-eth-tornado-cash"
+   "https://www.theblock.co/amp/post/284107/heco-bridge-exploiters-launder-145-million-usd-eth-tornado-cash",
+   "https://www.elliptic.co/insights/north-korean-hackers-return-to-tornado-cash-despite-sanctions",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
@@ -2677,11 +2729,13 @@
   "assets": "1,240 ETH, about 7.3 million USDT, 1.78 million USDC and 62,200 LIN",
   "loss_usd": 13600000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (Lazarus Group), per Elliptic (March 2024); a UN panel of experts also lists it among suspected North Korean thefts",
   "page": "https://czb.com/en/hacks/htx-hot-wallets-2023.html",
   "sources": [
    "https://coinmarketcap.com/academy/article/htx-formerly-huobi-lost-dollar136m-as-part-of-heco-chain-bridge-exploit-justin-sun-promises-full-refund",
-   "https://www.certik.com/resources/blog/heco-bridge-exploit"
+   "https://www.certik.com/resources/blog/heco-bridge-exploit",
+   "https://www.elliptic.co/insights/north-korean-hackers-return-to-tornado-cash-despite-sanctions",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
@@ -2715,12 +2769,14 @@
   "assets": "Mostly Bitcoin and Ethereum",
   "loss_usd": 100000000,
   "recovered_usd": null,
-  "attribution": "North Korea (Lazarus Group), suspected by analysts including Halborn; not confirmed by any authority",
+  "attribution": "North Korea (Lazarus Group), per the on-chain investigator ZachXBT, who traced Bybit funds to wallets from this theft (February 2025); Halborn and a UN panel of experts suspected it earlier. No law enforcement finding",
   "page": "https://czb.com/en/hacks/poloniex-2023.html",
   "sources": [
    "https://www.theblock.co/post/262563/justin-suns-crypto-exchange-poloniex-seemingly-hit-by-60-million-hack",
    "https://therecord.media/poloniex-cryptocurrency-platform-millions-stolen",
-   "https://www.halborn.com/blog/post/explained-the-poloniex-hack-november-2023"
+   "https://www.halborn.com/blog/post/explained-the-poloniex-hack-november-2023",
+   "https://techcrunch.com/2025/02/24/researchers-accuse-north-korea-of-1-4-billion-bybit-crypto-heist",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
@@ -2734,11 +2790,12 @@
   "assets": "Mainnet assets held by the network",
   "loss_usd": 200000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Not settled. A White House official said in October 2023 that it had some of the marks of earlier North Korean attacks",
   "page": "https://czb.com/en/hacks/mixin-network-2023.html",
   "sources": [
    "https://cointelegraph.com/news/mixin-network-hack-200-m-crypto-assets",
-   "https://securityaffairs.com/151433/uncategorized/mixin-network-200m-cyber-heist.html"
+   "https://securityaffairs.com/151433/uncategorized/mixin-network-200m-cyber-heist.html",
+   "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20231007/nk-suspected-in-sept-hack-of-decentralized-finance-project-report"
   ]
  },
  {
@@ -2824,7 +2881,7 @@
   "date": "2023-07-22",
   "name": "CoinsPaid",
   "who": "service",
-  "how": "unknown",
+  "how": "phishing",
   "chains": [
    "Other"
   ],
@@ -2838,7 +2895,8 @@
    "https://securityaffairs.com/148895/cyber-crime/coinspaid-cyber-heist.html",
    "https://www.cfr.org/cyber-operations/targeting-of-coinspaid-cryptocurrency-service",
    "https://techcrunch.com/2023/08/23/fbi-north-korea-lazarus-crypto",
-   "https://therecord.media/north-korea-lazarus-behind-crypto-heists"
+   "https://therecord.media/north-korea-lazarus-behind-crypto-heists",
+   "https://coinspaid.com/company-updates/the-coinspaid-hack-explained/"
   ]
  },
  {
@@ -3147,12 +3205,14 @@
   "assets": "ETH, BTC and USDC from hot wallets",
   "loss_usd": 28000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (Lazarus Group), per a US forfeiture complaint of October 2024. It speaks of an unnamed company; date and amount match, and The Block takes it to be Deribit",
   "page": "https://czb.com/en/hacks/deribit-2022.html",
   "sources": [
    "https://therecord.media/28-million-stolen-from-cryptocurrency-platform-deribit/",
    "https://www.certik.com/blog/deribit-incident-analysis",
-   "https://www.bitdefender.com/blog/hotforsecurity/crypto-exchange-deribit-loses-28-million-to-hot-wallet-hack"
+   "https://www.bitdefender.com/blog/hotforsecurity/crypto-exchange-deribit-loses-28-million-to-hot-wallet-hack",
+   "https://raw.githubusercontent.com/tayvano/lazarus-bluenoroff-research/main/pdfs/2024-10-04_24-cv-02828_Derbit-Hack.pdf",
+   "https://www.theblock.co/post/319680/u-s-moves-to-seize-2-7-million-from-lazarus-hacks-traced-through-tornado-cash-other-mixers"
   ]
  },
  {
@@ -3297,13 +3357,14 @@
   "assets": "WBTC, USDC, WETH and other tokens locked in the bridge",
   "loss_usd": 190000000,
   "recovered_usd": 36000000,
-  "attribution": "One man is charged in the US over about $2.8 million of it; hundreds of others copied the same transaction",
+  "attribution": "One man is charged in the US over about $2.8 million of it; hundreds of others copied the same transaction. A UN panel of experts also lists it among thefts North Korea is suspected of",
   "page": "https://czb.com/en/hacks/nomad-bridge-2022.html",
   "sources": [
    "https://cloud.google.com/blog/topics/threat-intelligence/dissecting-nomad-bridge-hack",
    "https://techcrunch.com/2022/08/02/nomad-chaotic-exploit-crypto/",
    "https://immunefi.com/blog/bug-fix-reviews/hack-analysis-nomad-bridge-august-2022/",
-   "https://decrypt.co/382230/israel-extradites-alleged-nomad-bridge-exploiter-to-us-over-2-8m-theft-report"
+   "https://decrypt.co/382230/israel-extradites-alleged-nomad-bridge-exploiter-to-us-over-2-8m-theft-report",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
@@ -3504,12 +3565,14 @@
   "assets": "173,600 ETH and 25.5 million USDC",
   "loss_usd": 625000000,
   "recovered_usd": null,
-  "attribution": "North Korea (Lazarus Group), per US officials; OFAC sanctioned an Ethereum address linked to the theft",
+  "attribution": "North Korea (Lazarus Group and APT38), per the FBI (April 2022); OFAC sanctioned an address linked to the funds",
   "page": "https://czb.com/en/hacks/ronin-network-2022.html",
   "sources": [
    "https://www.theblock.co/amp/post/139761/axie-infinitys-ethereum-sidechain-ronin-hit-by-600-million-exploit",
    "https://techcrunch.com/2022/04/15/us-officials-link-north-korean-lazarus-hackers-to-625m-axie-infinity-crypto-theft",
-   "https://fortune.com/2022/03/29/crypto-hack-record-heist-axie-infinity/"
+   "https://fortune.com/2022/03/29/crypto-hack-record-heist-axie-infinity/",
+   "https://www.theblock.co/post/156038/how-a-fake-job-offer-took-down-the-worlds-most-popular-crypto-game",
+   "https://www.fbi.gov/news/press-releases/fbi-statement-on-attribution-of-malicious-cyber-activity-posed-by-the-democratic-peoples-republic-of-korea"
   ]
  },
  {
@@ -3659,11 +3722,12 @@
   "assets": "206,809 BNB",
   "loss_usd": 80000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Not settled. A UN panel of experts lists it among thefts North Korea is suspected of (March 2024)",
   "page": "https://czb.com/en/hacks/qubit-finance-2022.html",
   "sources": [
    "https://www.coindesk.com/markets/2022/01/28/defi-protocol-qubit-finance-exploited-for-80m/",
-   "https://halborn.com/explained-the-qubit-hack-january-2022/"
+   "https://halborn.com/explained-the-qubit-hack-january-2022/",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
@@ -3998,12 +4062,13 @@
   "assets": "More than US$97 million of crypto-assets from warm wallets",
   "loss_usd": 97000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (Lazarus Group), per Chainalysis (January 2022)",
   "page": "https://czb.com/en/hacks/liquid-2021.html",
   "sources": [
    "https://www.elliptic.co/insights/liquid-exchange-hacked-94-million-stolen/",
    "https://therecord.media/japanese-crypto-exchange-liquid-hacked-for-94-million/",
-   "https://www.bankinfosecurity.com/hacker-steals-97-million-from-crypto-exchange-liquid-a-17333"
+   "https://www.bankinfosecurity.com/hacker-steals-97-million-from-crypto-exchange-liquid-a-17333",
+   "https://www.chainalysis.com/blog/north-korean-hackers-have-prolific-year-as-their-total-unlaundered-cryptocurrency-holdings-reach-all-time-high/"
   ]
  },
  {
@@ -4224,12 +4289,13 @@
   "assets": "About 2.98 million EASY tokens and about $6 million in stablecoins",
   "loss_usd": 81000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Not settled. A UN panel of experts lists it among thefts North Korea is suspected of (March 2024)",
   "page": "https://czb.com/en/hacks/easyfi-2021.html",
   "sources": [
    "https://www.coindesk.com/markets/2021/04/20/defi-protocol-easyfi-reports-hack-loss-of-over-80m-in-funds/",
    "https://www.halborn.com/blog/post/explained-the-easyfi-hack-april-2021",
-   "https://cointelegraph.com/news/reeling-from-post-hack-price-slump-easyfi-reveals-community-compensation-plan"
+   "https://cointelegraph.com/news/reeling-from-post-hack-price-slump-easyfi-reveals-community-compensation-plan",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
@@ -4452,11 +4518,12 @@
   "assets": "About 3 million EOS and 20 million XRP",
   "loss_usd": 19000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Not settled. Bithumb suspected insiders at the time; a UN panel of experts lists it among thefts North Korea is suspected of (March 2024)",
   "page": "https://czb.com/en/hacks/bithumb-2019.html",
   "sources": [
    "https://www.theblock.co/news/markets/2019-03-30-bithumb-hacked-for-20-million-funds-already-sent-to-exchanges-17815",
-   "https://securityaffairs.com/wordpress/83091/hacking/bithumb-hack-2.html"
+   "https://securityaffairs.com/wordpress/83091/hacking/bithumb-hack-2.html",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
@@ -4488,11 +4555,12 @@
   "assets": "Ether and ERC-20 tokens",
   "loss_usd": 16000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Not settled. A UN panel of experts lists it among thefts North Korea is suspected of (March 2024)",
   "page": "https://czb.com/en/hacks/cryptopia-2019.html",
   "sources": [
    "https://thespinoff.co.nz/business/28-05-2019/how-new-zealand-company-cryptopia-lost-over-20-million-from-a-hack",
-   "https://coindesk.com/markets/2019/05/15/hacked-cryptocurrency-exchange-cryptopia-goes-into-liquidation/"
+   "https://coindesk.com/markets/2019/05/15/hacked-cryptocurrency-exchange-cryptopia-goes-into-liquidation/",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
@@ -4526,11 +4594,32 @@
   "assets": "Bitcoin, MonaCoin and Bitcoin Cash",
   "loss_usd": 60000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Not settled. A UN panel of experts lists it among thefts North Korea is suspected of (March 2024)",
   "page": "https://czb.com/en/hacks/zaif-2018.html",
   "sources": [
    "https://www.nippon.com/en/currents/d00438/",
-   "https://fortune.com/2018/09/20/cryptocurrency-exchange-hack-zaif-japan-60-million/"
+   "https://fortune.com/2018/09/20/cryptocurrency-exchange-hack-zaif-japan-60-million/",
+   "https://docs.un.org/en/S/2024/215"
+  ]
+ },
+ {
+  "date": "2018-07-09",
+  "name": "Bancor",
+  "who": "defi",
+  "how": "key",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "24,984 ETH, about 229 million NPXS, 3.2 million BNT",
+  "loss_usd": 23500000,
+  "recovered_usd": null,
+  "attribution": "Not settled. A UN panel of experts lists it among thefts North Korea is suspected of (March 2024)",
+  "page": "https://czb.com/en/hacks/bancor-2018.html",
+  "sources": [
+   "https://www.bankinfosecurity.com/cryptocurrency-exchange-developer-bancor-loses-235-million-a-11188",
+   "https://www.bleepingcomputer.com/news/security/hacker-steals-135-million-from-bancor-cryptocurrency-exchange/",
+   "https://www.csoonline.com/article/3289384/hackers-steal-235m-in-cryptocurrency-from-decentralized-crypto-exchange-bancor.html",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
@@ -4544,11 +4633,12 @@
   "assets": "About 35 billion won of tokens, including XRP",
   "loss_usd": 31000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Not settled. A UN panel of experts lists it among thefts North Korea is suspected of (March 2024)",
   "page": "https://czb.com/en/hacks/bithumb-2018.html",
   "sources": [
    "https://techcrunch.com/2018/06/19/korean-crypto-exchange-bithumb-says-it-lost-over-30m-following-a-hack",
-   "https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/bithumb-hacked-promises-to-cover-stolen-31-million"
+   "https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/bithumb-hacked-promises-to-cover-stolen-31-million",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
@@ -4562,11 +4652,12 @@
   "assets": "Altcoins including Pundi X (NPXS), NPER and ATX",
   "loss_usd": 40000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Not settled. A UN panel of experts lists it among thefts North Korea is suspected of (March 2024)",
   "page": "https://czb.com/en/hacks/coinrail-2018.html",
   "sources": [
    "https://techcrunch.com/2018/06/10/korean-crypto-exchange-coinrail-loses-over-40m-in-tokens-following-a-hack",
-   "https://www.koreatimes.co.kr/amp/economy/20180611/coinrail-hacked-cryptocurrency-worth-w40-bil-lost"
+   "https://www.koreatimes.co.kr/amp/economy/20180611/coinrail-hacked-cryptocurrency-worth-w40-bil-lost",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
@@ -4586,6 +4677,27 @@
    "https://www.theregister.com/2018/04/24/myetherwallet_dns_hijack/",
    "https://www.engadget.com/2018-04-25-hackers-dns-phishing-scam-cryptocurrency-myetherwallet.html",
    "https://www.internetsociety.org/blog/2018/04/amazons-route-53-bgp-hijack/"
+  ]
+ },
+ {
+  "date": "2018-04-21",
+  "name": "Gate.io",
+  "who": "exchange",
+  "how": "phishing",
+  "chains": [
+   "Bitcoin",
+   "Ethereum"
+  ],
+  "assets": "BTC, ETH, ZEC, DOGE, XRP, LTC, ETC",
+  "loss_usd": 234300000,
+  "recovered_usd": null,
+  "attribution": "North Korea (Lazarus Group), per the US Treasury (March 2020). It describes an unnamed exchange robbed that month; ZachXBT says it was Gate.io, and a UN panel of experts lists Gate.io by name",
+  "page": "https://czb.com/en/hacks/gate-io-2018.html",
+  "sources": [
+   "https://home.treasury.gov/news/press-releases/sm924",
+   "https://cryptoslate.com/north-korean-hackers-move-3-2m-from-gate-io-2018-hack/",
+   "https://coinedition.com/zachxbt-slams-gate-io-for-not-disclosing-2018-hack-behind-230m-loss/",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
@@ -4637,11 +4749,12 @@
   "assets": "About 17 percent of the exchange's total assets, in several coins",
   "loss_usd": null,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Not settled. A UN panel of experts lists it among thefts North Korea is suspected of (March 2024)",
   "page": "https://czb.com/en/hacks/youbit-2017.html",
   "sources": [
    "https://www.cnbc.com/2017/12/19/yapian-youbit-exchange-files-bankruptcy.html",
-   "https://siliconangle.com/2017/12/19/south-korean-bitcoin-exchange-youbit-files-bankruptcy-following-successful-hack/"
+   "https://siliconangle.com/2017/12/19/south-korean-bitcoin-exchange-youbit-files-bankruptcy-following-successful-hack/",
+   "https://docs.un.org/en/S/2024/215"
   ]
  },
  {
