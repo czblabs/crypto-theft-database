@@ -35,7 +35,7 @@
 | `data/incidents.csv` | 每起一行，UTF-8 |
 | `data/incidents.json` | 内容相同，`chains` 和 `sources` 是列表，空值写成 `null` |
 
-每周一自动从 czb.com 同步一次。文件内容是英文，中文的经过写在网站的详情页里。
+每周一自动从 czb.com 同步一次，再同步到 [Hugging Face](https://huggingface.co/datasets/czbweb3/crypto-theft-database)。文件内容是英文，中文的经过写在网站的详情页里。
 
 ## 字段
 

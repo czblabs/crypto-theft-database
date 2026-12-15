@@ -4,12 +4,14 @@ on:
     - cron: "23 5 * * 1"   # Mondays 05:23 UTC, after the weekly review on czb.com
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency: update
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v7
       - run: python3 scripts/update.py
@@ -20,3 +22,23 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -am "Update data $(date -u +%F)"
           git push
+
+  huggingface:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write   # Hugging Face accepts this workflow as a trusted publisher; no token is stored
+    env:
+      HF_OIDC_RESOURCE: datasets/czbweb3/crypto-theft-database
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main   # includes the commit made above
+      - id: build
+        run: python3 scripts/build_huggingface.py "$RUNNER_TEMP/hf" | tee -a "$GITHUB_OUTPUT"
+      - if: steps.build.outputs.changed == 'true'
+        run: |
+          pip install --quiet huggingface_hub==2.7.0
+          hf upload czbweb3/crypto-theft-database "$RUNNER_TEMP/hf" . --repo-type=dataset --commit-message "Update data $(date -u +%F)"

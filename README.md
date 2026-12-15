@@ -35,7 +35,7 @@ Losses are in US dollars at the time of the theft. A year's number depends on ho
 | `data/incidents.csv` | One row per case, UTF-8 |
 | `data/incidents.json` | The same, with `chains` and `sources` as lists and empty values as `null` |
 
-A scheduled job copies the current data from czb.com every Monday.
+A scheduled job copies the current data from czb.com every Monday, and from here to [Hugging Face](https://huggingface.co/datasets/czbweb3/crypto-theft-database).
 
 ## Fields
 
