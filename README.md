@@ -7,14 +7,14 @@ Major thefts of crypto assets since 2011: who was robbed, how it was done, how m
 <!-- table -->
 | Year | Cases | Lost | Returned | Largest case |
 |---|---:|---:|---:|---|
-| 2026 | 65 | $8.78B | $287.5M | [Binance](https://czb.com/en/hacks/binance-2026.html) $6.34B |
-| 2025 | 32 | $3.03B | $212.5M | [Bybit](https://czb.com/en/hacks/bybit-2025.html) $1.50B |
-| 2024 | 35 | $2.05B | $168.6M | [DMM Bitcoin](https://czb.com/en/hacks/dmm-bitcoin-2024.html) $308.0M |
+| 2026 | 65 | $8.83B | $435.6M | [Binance](https://czb.com/en/hacks/binance-2026.html) $6.34B |
+| 2025 | 32 | $3.03B | $233.2M | [Bybit](https://czb.com/en/hacks/bybit-2025.html) $1.50B |
+| 2024 | 35 | $2.06B | $189.6M | [DMM Bitcoin](https://czb.com/en/hacks/dmm-bitcoin-2024.html) $308.0M |
 | 2023 | 24 | $1.48B | $200.8M | [Mixin Network](https://czb.com/en/hacks/mixin-network-2023.html) $200.0M |
-| 2022 | 34 | $3.49B | $145.1M | [Ronin Network](https://czb.com/en/hacks/ronin-network-2022.html) $625.0M |
+| 2022 | 34 | $3.49B | $285.1M | [Ronin Network](https://czb.com/en/hacks/ronin-network-2022.html) $625.0M |
 | 2021 | 31 | $2.18B | $611.0M | [Poly Network](https://czb.com/en/hacks/poly-network-2021.html) $611.0M |
 | 2020 | 5 | $3.84B | $266.9M | [LuBian mining pool](https://czb.com/en/hacks/lubian-mining-pool-2020.html) $3.50B |
-| 2019 | 6 | $156.2M | – | [Upbit](https://czb.com/en/hacks/upbit-2019.html) $41.5M |
+| 2019 | 6 | $151.9M | – | [Upbit](https://czb.com/en/hacks/upbit-2019.html) $41.5M |
 | 2018 | 7 | $837.8M | – | [Coincheck](https://czb.com/en/hacks/coincheck-2018.html) $532.6M |
 | 2017 | 3 | $93.9M | – | [NiceHash](https://czb.com/en/hacks/nicehash-2017.html) $63.9M |
 | 2016 | 3 | $123.0M | $50.0M | [Bitfinex](https://czb.com/en/hacks/bitfinex-2016.html) $71.0M |
@@ -22,7 +22,7 @@ Major thefts of crypto assets since 2011: who was robbed, how it was done, how m
 | 2014 | 1 | $500.0M | – | [Mt. Gox](https://czb.com/en/hacks/mt-gox-2014.html) $500.0M |
 | 2012 | 2 | $250K | – | [Bitfloor](https://czb.com/en/hacks/bitfloor-2012.html) $250K |
 | 2011 | 1 | – | – | [Mt. Gox](https://czb.com/en/hacks/mt-gox-2011.html) – |
-| **All** | **250** | **$26.56B** | **$1.94B** | |
+| **All** | **250** | **$26.61B** | **$2.27B** | |
 <!-- /table -->
 
 Losses are in US dollars at the time of the theft. A year's number depends on how thoroughly that year was covered (see *Limits*).

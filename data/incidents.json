@@ -331,7 +331,8 @@
   "sources": [
    "https://cointelegraph.com/news/mercado-bitcoin-hack",
    "https://bitbo.io/news/mercado-bitcoin-hack-40-million/",
-   "https://protos.com/mercado-bitcoin-hack-losses-are-at-46m-and-growing/"
+   "https://protos.com/mercado-bitcoin-hack-losses-are-at-46m-and-growing/",
+   "https://incrypted.com/es/mercado-bitcoin-reporto-un-incidente-de-seguridad-de-38-millones/"
   ]
  },
  {
@@ -620,13 +621,14 @@
   "assets": "Hot and warm wallet assets including ETH, XRP, USDT, USDC, AVAX, BNB, ZEC and TRX",
   "loss_usd": 387500000,
   "recovered_usd": null,
-  "attribution": "North Korea is suspected by Bitget CEO Gracy Chen, who says the attacker's identity is unconfirmed",
+  "attribution": "North Korea, per Chainalysis; Elliptic calls a link highly likely. Bitget CEO Gracy Chen also suspects it, but said at the time that the attacker had not been identified",
   "page": "https://czb.com/en/hacks/bitget-2026.html",
   "sources": [
    "https://www.insurancejournal.com/news/international/2026/09/25/886838.htm",
    "https://theblock.co/news/markets/2026-09-24-more-than-170-million-in-crypto-moves-from-bitget-wallets-unidentified-address-416345",
    "https://decrypt.co/379350/bitget-hack-387m-what-happened-why-north-korea-suspect",
-   "https://thedefiant.io/news/hacks/bitget-raises-hack-estimate-to-387-5-million-as-token-accounting-widens"
+   "https://thedefiant.io/news/hacks/bitget-raises-hack-estimate-to-387-5-million-as-token-accounting-widens",
+   "https://decrypt.co/380005/chainalysis-ai-87m-bitget-hack-north-korea"
   ]
  },
  {
@@ -714,15 +716,17 @@
    "Cronos",
    "Ethereum"
   ],
-  "assets": "Assets borrowed against inflated TONIC collateral; about $6.3 million bridged to Ethereum as ETH",
-  "loss_usd": 75000000,
-  "recovered_usd": null,
+  "assets": "Assets worth $120.4 million borrowed from nine markets against inflated TONIC",
+  "loss_usd": 120400000,
+  "recovered_usd": 111200000,
   "attribution": null,
   "page": "https://czb.com/en/hacks/tectonic-cronos-2026.html",
   "sources": [
    "https://decrypt.co/376913/crypto-coms-cronos-halts-entire-blockchain-after-75m-tectonic-exploit",
    "https://halborn.com/blog/post/explained-the-tectonic-hack-august-2026",
-   "https://coinedition.com/august-losses-hit-136-3m-but-one-defi-event-carries-the-warning/"
+   "https://coinedition.com/august-losses-hit-136-3m-but-one-defi-event-carries-the-warning/",
+   "https://theblock.co/news/ecosystems/2026-09-08-cronos-post-mortem-413724",
+   "https://cointelegraph.com/news/cronos-tectonic-rollback-111m-9m-escaped"
   ]
  },
  {
@@ -853,12 +857,14 @@
   ],
   "assets": "USDC from the OLP liquidity vault",
   "loss_usd": 23750000,
-  "recovered_usd": null,
+  "recovered_usd": 650000,
   "attribution": null,
   "page": "https://czb.com/en/hacks/ostium-2026.html",
   "sources": [
    "https://blocksec.com/blog/defi-security-incidents-afx-trade-ostium",
-   "https://www.halborn.com/blog/post/explained-the-ostium-hack-july-2026"
+   "https://www.halborn.com/blog/post/explained-the-ostium-hack-july-2026",
+   "https://www.theblock.co/news/ecosystems/2026-07-30-ostium-post-mortem-exploit-410122",
+   "https://cryptobriefing.com/ostium-recovery-plan-repays-wallets/"
   ]
  },
  {
@@ -876,7 +882,9 @@
   "page": "https://czb.com/en/hacks/bonkdao-2026.html",
   "sources": [
    "https://blocksec.com/blog/defi-security-incidents-afx-trade-ostium",
-   "https://www.halborn.com/blog/post/explained-the-bonkdao-hack-july-2026"
+   "https://www.halborn.com/blog/post/explained-the-bonkdao-hack-july-2026",
+   "https://www.theblock.co/news/ecosystems/2026-07-06-bonkdao-loses-20-million-following-malicious-governance-proposal-attack-407343",
+   "https://www.kucoin.com/news/flash/bonkdao-security-incident-resolved-bonk-ecosystem-continues-normal-operations"
   ]
  },
  {
@@ -965,14 +973,15 @@
    "BNB Chain"
   ],
   "assets": "H tokens from more than 17 Safe wallets, plus 100M extra H minted on BSC",
-  "loss_usd": 32000000,
+  "loss_usd": 36000000,
   "recovered_usd": null,
   "attribution": null,
   "page": "https://czb.com/en/hacks/humanity-protocol-2026.html",
   "sources": [
    "https://www.theblock.co/news/ecosystems/2026-06-08-humanity-protocol-exploit-404053",
    "https://cointelegraph.com/news/humanity-h-token-tanks-85-following-30m-private-key-compromise",
-   "https://thedefiant.io/news/hacks/humanity-protocol-36m-hack-private-key-foundation-laptop"
+   "https://thedefiant.io/news/hacks/humanity-protocol-36m-hack-private-key-foundation-laptop",
+   "https://www.theblock.co/news/ecosystems/2026-07-02-humanity-protocol-repositions-toward-enterprise-ai-after-36-million-hack-founder-says-407049"
   ]
  },
  {
@@ -986,7 +995,7 @@
   ],
   "assets": "5 billion SYS released without a matching burn",
   "loss_usd": 10000000,
-  "recovered_usd": null,
+  "recovered_usd": 10000000,
   "attribution": null,
   "page": "https://czb.com/en/hacks/syscoin-bridge-2026.html",
   "sources": [
@@ -1042,12 +1051,14 @@
   ],
   "assets": "103.6 tBTC, 1,625 ETH and 147,000 USDC",
   "loss_usd": 11580000,
-  "recovered_usd": null,
+  "recovered_usd": 8500000,
   "attribution": null,
   "page": "https://czb.com/en/hacks/verus-ethereum-bridge-2026-05.html",
   "sources": [
    "https://www.theblock.co/news/ecosystems/2026-05-17-verus-ethereum-bridge-exploit-401571",
-   "https://www.halborn.com/blog/post/explained-the-verus-ethereum-bridge-hack-may-2026"
+   "https://www.halborn.com/blog/post/explained-the-verus-ethereum-bridge-hack-may-2026",
+   "https://www.theblock.co/news/ecosystems/2026-05-22-verus-bridge-exploiter-returns-4052-eth-402319",
+   "https://cointelegraph.com/news/verus-bridge-hacker-returns-85m-eth-28m-bounty"
   ]
  },
  {
@@ -1089,13 +1100,15 @@
   "assets": "116,500 rsETH",
   "loss_usd": 292000000,
   "recovered_usd": null,
-  "attribution": "North Korea (Lazarus Group, TraderTraitor), preliminary, per LayerZero Labs",
+  "attribution": "North Korea (Lazarus Group, TraderTraitor), per LayerZero Labs' preliminary finding; TRM Labs also counts it among North Korea's thefts",
   "page": "https://czb.com/en/hacks/kelpdao-layerzero-2026.html",
   "sources": [
    "https://layerzero.network/blog/kelpdao-incident-statement",
    "https://www.chainalysis.com/blog/kelpdao-bridge-exploit-april-2026/",
    "https://www.coindesk.com/tech/2026/04/19/2026-s-biggest-crypto-exploit-kelp-dao-hit-for-usd292-million-with-wrapped-ether-stranded-across-20-chains",
-   "https://www.coindesk.com/markets/2026/04/21/arbitrum-freezes-usd71-million-in-ether-tied-to-kelp-dao-exploit"
+   "https://www.coindesk.com/markets/2026/04/21/arbitrum-freezes-usd71-million-in-ether-tied-to-kelp-dao-exploit",
+   "https://www.theblock.co/news/ecosystems/2026-05-09-arbitrums-71-million-in-eth-cleared-for-aave-transfer-as-north-korea-terrorism-creditors-retain-legal-claim-400642",
+   "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen"
   ]
  },
  {
@@ -1108,12 +1121,13 @@
   ],
   "assets": "Assets from the lending protocol",
   "loss_usd": 18400000,
-  "recovered_usd": null,
+  "recovered_usd": 13700000,
   "attribution": null,
   "page": "https://czb.com/en/hacks/rhea-finance-2026.html",
   "sources": [
    "https://www.theblock.co/news/ecosystems/2026-04-17-rhea-finance-post-mortem-exploit-losses-18-4-million-double-initial-estimates-397961",
-   "https://blocksec.com/blog/newsletter-april-2026"
+   "https://blocksec.com/blog/newsletter-april-2026",
+   "https://www.quillaudits.com/blog/hack-analysis/rhea-finance-hack"
   ]
  },
  {
@@ -1145,7 +1159,7 @@
   "assets": "Assets from at least 18 token vaults, including JLP, SOL and BTC staking vaults",
   "loss_usd": 295700000,
   "recovered_usd": null,
-  "attribution": "Suspected North Korea-linked actors, per Elliptic and Drift's own assessment; Chainalysis says this is yet to be confirmed",
+  "attribution": "Suspected North Korea-linked actors, per Elliptic and Drift's own assessment; TRM Labs also counts it among North Korea's thefts, while Chainalysis said this was yet to be confirmed",
   "page": "https://czb.com/en/hacks/drift-protocol-2026.html",
   "sources": [
    "https://www.elliptic.co/insights/drift-protocol-exploited-for-286-million-in-suspected-dprk-linked-attack/",
@@ -1153,7 +1167,8 @@
    "https://blocksec.com/blog/newsletter-april-2026",
    "https://www.drift.trade/updates/incident-recovery-update-april-16-2026-now",
    "https://www.theblock.co/news/ecosystems/2026-10-02-drift-opens-exploit-recovery-claims-initial-payouts-just-over-1-user-losses-417581",
-   "https://crypto.news/velocity-drift-recovery-plan-shutdown/"
+   "https://crypto.news/velocity-drift-recovery-plan-shutdown/",
+   "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen"
   ]
  },
  {
@@ -1172,7 +1187,9 @@
   "sources": [
    "https://www.theblock.co/news/defi/2026-03-22-resolvs-usr-stablecoin-depegs-after-attacker-mints-80-million-unbacked-tokens-extracts-roughly-25-million-394582",
    "https://therecord.media/hacker-breaches-resolv-defi-25-million",
-   "https://blocksec.com/blog/newsletter-march-2026"
+   "https://blocksec.com/blog/newsletter-march-2026",
+   "https://www.theblock.co/news/ecosystems/2026-03-24-resolv-issues-72-hour-ultimatum-to-exploiter-for-90-return-of-25-million-in-funds-394838",
+   "https://www.kucoin.com/news/flash/resolv-foundation-announces-post-attack-recovery-plan-and-launches-rwa-product-line-vault-street"
   ]
  },
  {
@@ -1208,7 +1225,8 @@
   "page": "https://czb.com/en/hacks/yieldblox-2026.html",
   "sources": [
    "https://blocksec.com/blog/newsletter-february-2026",
-   "https://www.halborn.com/blog/post/explained-the-yieldblox-hack-february-2026"
+   "https://www.halborn.com/blog/post/explained-the-yieldblox-hack-february-2026",
+   "https://blockaid.io/blog/73-quarantined-how-blockaid-and-stellar-validators-contained-a-10m-price-manipulation-attack"
   ]
  },
  {
@@ -1221,13 +1239,14 @@
   ],
   "assets": "SOL and tokens from treasury and fee wallets",
   "loss_usd": 40000000,
-  "recovered_usd": null,
+  "recovered_usd": 4700000,
   "attribution": null,
   "page": "https://czb.com/en/hacks/step-finance-2026.html",
   "sources": [
    "https://crypto.news/step-finance-shutdown-solana-january-hack-2026/",
    "https://www.halborn.com/blog/post/explained-the-step-finance-hack-january-2026",
-   "https://www.tomshardware.com/tech-industry/cyber-security/usd40-million-worth-of-crypto-stolen-from-step-finance-hackers-compromise-executives-devices-to-gain-illicit-access"
+   "https://www.tomshardware.com/tech-industry/cyber-security/usd40-million-worth-of-crypto-stolen-from-step-finance-hackers-compromise-executives-devices-to-gain-illicit-access",
+   "https://www.theblock.co/news/ecosystems/2026-02-24-step-finance-shuts-down-390964"
   ]
  },
  {
@@ -1259,7 +1278,7 @@
   ],
   "assets": "1,459 BTC and about 2.05 million LTC",
   "loss_usd": 282000000,
-  "recovered_usd": 700000,
+  "recovered_usd": null,
   "attribution": null,
   "page": "https://czb.com/en/hacks/hardware-wallet-seed-social-engineering-2026.html",
   "sources": [
@@ -1283,7 +1302,8 @@
   "sources": [
    "https://www.theblock.co/news/ecosystems/2026-01-08-truebit-26-million-exploit-384861",
    "https://www.certik.com/blog/truebit-incident-analysis",
-   "https://blocksec.com/blog/newsletter-january-2026"
+   "https://blocksec.com/blog/newsletter-january-2026",
+   "https://therecord.media/26-million-in-crypto-stolen-truebit"
   ]
  },
  {
@@ -1388,12 +1408,14 @@
   ],
   "assets": "Assets in Composable Stable Pools across multiple chains",
   "loss_usd": 128640000,
-  "recovered_usd": null,
+  "recovered_usd": 20700000,
   "attribution": null,
   "page": "https://czb.com/en/hacks/balancer-v2-2025.html",
   "sources": [
    "https://research.checkpoint.com/2025/how-an-attacker-drained-128m-from-balancer-through-rounding-error-exploitation/",
-   "https://blog.trailofbits.com/2025/11/07/balancer-hack-analysis-and-guidance-for-the-defi-ecosystem/"
+   "https://blog.trailofbits.com/2025/11/07/balancer-hack-analysis-and-guidance-for-the-defi-ecosystem/",
+   "https://dlnews.com/articles/defi/stakewise-uses-loophole-to-take-back-funds-from-balancer-hacker/",
+   "https://crypto.news/berachain-recovers-12-8m-lost-balancer-exploit-2025/"
   ]
  },
  {
@@ -1489,7 +1511,7 @@
   "page": "https://czb.com/en/hacks/npm-chalk-debug-2025.html",
   "sources": [
    "https://blog.checkpoint.com/crypto/the-great-npm-heist-september-2025/",
-   "https://tollbit.theregister.com/2025/09/08/dev_falls_for_phishing_email"
+   "https://www.theregister.com/2025/09/08/dev_falls_for_phishing_email/"
   ]
  },
  {
@@ -1597,7 +1619,7 @@
   "date": "2025-07-19",
   "name": "CoinDCX",
   "who": "exchange",
-  "how": "unknown",
+  "how": "phishing",
   "chains": [
    "Ethereum",
    "Solana"
@@ -1609,7 +1631,9 @@
   "page": "https://czb.com/en/hacks/coindcx-2025.html",
   "sources": [
    "https://techcrunch.com/2025/07/21/indian-crypto-exchange-coindcx-confirms-44-million-stolen-during-hack",
-   "https://www.theblock.co/amp/post/363479/coindcx-ceo-blames-server-breach-for-44-million-exploit-indian-firm-will-cover-losses"
+   "https://www.theblock.co/amp/post/363479/coindcx-ceo-blames-server-breach-for-44-million-exploit-indian-firm-will-cover-losses",
+   "https://www.theblock.co/news/markets/2025-07-31-coindcx-employee-arrested-police-crypto-theft-364993",
+   "https://cointelegraph.com/news/coindcx-hack-employee-arrested-44m-crypto-theft"
   ]
  },
  {
@@ -1890,12 +1914,13 @@
   "assets": "Hot wallet assets across 16 blockchains, including at least $16M SOL, $12M XRP and $5M BTC",
   "loss_usd": 70000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (Lazarus Group), per on-chain investigator ZachXBT, who tied the thief's wallets to those of the Bybit theft; not an official finding",
   "page": "https://czb.com/en/hacks/phemex-2025.html",
   "sources": [
    "https://www.securityweek.com/hackers-drain-over-85-million-from-crypto-exchange-phemex/",
    "https://www.theblock.co/post/336754/north-korea-hack-group-possibly-behind-70-million-phemex-exploit-experts-say",
-   "https://www.halborn.com/blog/post/explained-the-phemex-hack-january-2025"
+   "https://www.halborn.com/blog/post/explained-the-phemex-hack-january-2025",
+   "https://cointelegraph.com/news/lazarus-group-consolidates-bybit-phemex-hacker-wallet"
   ]
  },
  {
@@ -1913,7 +1938,7 @@
   "page": "https://czb.com/en/hacks/solana-web3js-npm-2024.html",
   "sources": [
    "https://socket.dev/blog/supply-chain-attack-solana-web3-js-library",
-   "https://tollbit.theregister.com/2024/12/05/solana_javascript_sdk_compromised/"
+   "https://www.theregister.com/2024/12/05/solana_javascript_sdk_compromised/"
   ]
  },
  {
@@ -1985,11 +2010,12 @@
   "assets": "Digital assets from lending markets",
   "loss_usd": 50000000,
   "recovered_usd": null,
-  "attribution": "North Korea (UNC4736 / AppleJeus / Citrine Sleet), per Mandiant as reported by SecurityWeek",
+  "attribution": "North Korea, per Mandiant (UNC4736, also known as AppleJeus or Citrine Sleet) and the US and South Korean governments (January 2025)",
   "page": "https://czb.com/en/hacks/radiant-capital-2024.html",
   "sources": [
    "https://cointelegraph.com/news/radiant-capital-attacker-compromised-multiple-developers-devices-post-mortem",
-   "https://www.securityweek.com/radiant-capital-50-million-heist-blamed-on-north-korean-hackers/"
+   "https://www.securityweek.com/radiant-capital-50-million-heist-blamed-on-north-korean-hackers/",
+   "https://www.securityweek.com/us-japan-south-korea-blame-north-korean-hackers-for-660m-crypto-heists/"
   ]
  },
  {
@@ -2056,15 +2082,16 @@
   "chains": [
    "Other"
   ],
-  "assets": "ETH, BNB, USDT and 360+ other tokens from hot wallets",
+  "assets": "ETH, BNB, USDT and many other tokens from hot wallets",
   "loss_usd": 52000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (Lazarus Group), suspected: ZachXBT tied addresses from this theft to the wallets of the Bybit theft; not an official finding",
   "page": "https://czb.com/en/hacks/bingx-2024.html",
   "sources": [
    "https://www.halborn.com/blog/post/explained-the-bingx-hack-september-2024",
    "https://www.theblock.co/post/317448/crypto-exchange-bingx-faces-an-estimated-43-million-security-exploit-peckshield",
-   "https://securityaffairs.com/168703/uncategorized/hackers-stole-44m-from-bingx.html"
+   "https://securityaffairs.com/168703/uncategorized/hackers-stole-44m-from-bingx.html",
+   "https://www.csoonline.com/article/3831315/bybits-1-5b-hack-linked-to-north-koreas-lazarus-group.html"
   ]
  },
  {
@@ -2137,7 +2164,8 @@
   "page": "https://czb.com/en/hacks/genesis-creditor-2024.html",
   "sources": [
    "https://www.theblock.co/news/regulation/2024-09-19-blockchain-sleuth-zachxbt-alleges-three-perps-involved-in-243-million-theft-of-single-genesis-creditor-317349",
-   "https://www.yahoo.com/news/doj-charges-12-263m-crypto-070237885.html"
+   "https://www.yahoo.com/news/doj-charges-12-263m-crypto-070237885.html",
+   "https://cointelegraph.com/news/malone-lam-pleads-guilty-245m-crypto-theft-conspiracy"
   ]
  },
  {
@@ -2170,12 +2198,14 @@
   "assets": "More than 200 assets, over $100 million of it SHIB",
   "loss_usd": 235000000,
   "recovered_usd": null,
-  "attribution": "North Korea, per Elliptic (analyst assessment, not an official finding)",
+  "attribution": "North Korea, per the US and South Korean governments (joint statement with Japan, January 2025); Elliptic had already said so in July 2024",
   "page": "https://czb.com/en/hacks/wazirx-2024.html",
   "sources": [
    "https://coindesk.com/business/2024/07/18/crypto-exchange-wazirx-sees-230m-in-suspicious-withdrawals-largely-100m-in-shib-token",
    "https://cointelegraph.com/news/wazirx-230m-breach-post-mortem",
-   "https://halborn.com/blog/post/explained-the-wazirx-hack-july-2024"
+   "https://halborn.com/blog/post/explained-the-wazirx-hack-july-2024",
+   "https://www.securityweek.com/us-japan-south-korea-blame-north-korean-hackers-for-660m-crypto-heists/",
+   "https://techcrunch.com/2025/01/14/north-korea-stole-over-659m-in-crypto-heists-during-2024-deploys-fake-job-seekers/"
   ]
  },
  {
@@ -2282,13 +2312,14 @@
   ],
   "assets": "5 billion GALA minted, about 600 million GALA sold",
   "loss_usd": 21000000,
-  "recovered_usd": null,
+  "recovered_usd": 21000000,
   "attribution": null,
   "page": "https://czb.com/en/hacks/gala-games-2024.html",
   "sources": [
    "https://decrypt.co/231528/gala-games-240-million-worth-tokens-swiped-exploit",
    "https://www.theblock.co/news/web3/2024-05-21-gala-games-exploiter-returns-21-million-taken-from-the-200-million-exploit-295723",
-   "https://www.halborn.com/blog/post/explained-the-gala-games-hack-may-2024"
+   "https://www.halborn.com/blog/post/explained-the-gala-games-hack-may-2024",
+   "https://cointelegraph.com/news/gala-games-exploiter-returns-ether-gala-token-attack"
   ]
  },
  {
@@ -2376,15 +2407,17 @@
    "XRP Ledger"
   ],
   "assets": "BTC, ETH, SOL, XRP and other tokens",
-  "loss_usd": 14800000,
+  "loss_usd": 16130000,
   "recovered_usd": null,
-  "attribution": "North Korea (Lazarus Group), per a US investigation reported by SecurityLab",
+  "attribution": "North Korea, per a joint statement by the US, Japan and South Korea (January 2025)",
   "page": "https://czb.com/en/hacks/rain-2024.html",
   "sources": [
    "https://www.theblock.co/news/regulation/2024-05-13-crypto-exchange-rain-likely-exploited-for-14-8-million-zachxbt-294036",
    "https://www.halborn.com/blog/post/explained-the-rain-exchange-hack-may-2024",
    "https://cointelegraph.com/news/rain-exchange-hacker-launders-eth-tornado-cash",
-   "https://www.securitylab.ru/news/554639.php"
+   "https://www.securitylab.ru/news/554639.php",
+   "https://www.securityweek.com/us-japan-south-korea-blame-north-korean-hackers-for-660m-crypto-heists/",
+   "https://techcrunch.com/2025/01/14/north-korea-stole-over-659m-in-crypto-heists-during-2024-deploys-fake-job-seekers/"
   ]
  },
  {
@@ -2682,11 +2715,12 @@
   "assets": "Mostly Bitcoin and Ethereum",
   "loss_usd": 100000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea (Lazarus Group), suspected by analysts including Halborn; not confirmed by any authority",
   "page": "https://czb.com/en/hacks/poloniex-2023.html",
   "sources": [
    "https://www.theblock.co/post/262563/justin-suns-crypto-exchange-poloniex-seemingly-hit-by-60-million-hack",
-   "https://therecord.media/poloniex-cryptocurrency-platform-millions-stolen"
+   "https://therecord.media/poloniex-cryptocurrency-platform-millions-stolen",
+   "https://www.halborn.com/blog/post/explained-the-poloniex-hack-november-2023"
   ]
  },
  {
@@ -2797,12 +2831,14 @@
   "assets": "Several cryptocurrencies from the company's own reserves",
   "loss_usd": 37300000,
   "recovered_usd": null,
-  "attribution": "North Korea (Lazarus Group), suspected by CoinsPaid itself; it shared no technical evidence",
+  "attribution": "North Korea (Lazarus Group, TraderTraitor), per the FBI (August 2023); CoinsPaid had suspected it in July",
   "page": "https://czb.com/en/hacks/coinspaid-2023.html",
   "sources": [
    "https://cointelegraph.com/news/coinpaid-crypto-payments-suspect-lazarus-group-behind-hack",
    "https://securityaffairs.com/148895/cyber-crime/coinspaid-cyber-heist.html",
-   "https://www.cfr.org/cyber-operations/targeting-of-coinspaid-cryptocurrency-service"
+   "https://www.cfr.org/cyber-operations/targeting-of-coinspaid-cryptocurrency-service",
+   "https://techcrunch.com/2023/08/23/fbi-north-korea-lazarus-crypto",
+   "https://therecord.media/north-korea-lazarus-behind-crypto-heists"
   ]
  },
  {
@@ -2818,11 +2854,13 @@
   "assets": "ETH, BTC, TRX, USDT, USDC and other tokens from hot wallets",
   "loss_usd": 60000000,
   "recovered_usd": null,
-  "attribution": "North Korea (Lazarus Group), suspected by on-chain investigator ZachXBT from on-chain patterns; not confirmed by Alphapo or any authority",
+  "attribution": "North Korea (Lazarus Group, TraderTraitor), per the FBI (August 2023); ZachXBT had suspected it from the start",
   "page": "https://czb.com/en/hacks/alphapo-2023.html",
   "sources": [
    "https://cointelegraph.com/news/alphapo-payment-provider-hack-estimated-over-60m-on-chain-sleuth",
-   "https://decrypt.co/150282/north-korean-hacker-cell-lazarus-allegedly-behind-60m-alphapo-hack"
+   "https://decrypt.co/150282/north-korean-hacker-cell-lazarus-allegedly-behind-60m-alphapo-hack",
+   "https://techcrunch.com/2023/08/23/fbi-north-korea-lazarus-crypto",
+   "https://therecord.media/north-korea-lazarus-behind-crypto-heists"
   ]
  },
  {
@@ -2899,11 +2937,13 @@
   "assets": "BTC, ETH, USDT and other assets",
   "loss_usd": 100000000,
   "recovered_usd": null,
-  "attribution": "North Korea (Lazarus Group), per Elliptic with high confidence",
+  "attribution": "North Korea (Lazarus Group, TraderTraitor), per the FBI (August 2023) and Elliptic",
   "page": "https://czb.com/en/hacks/atomic-wallet-2023.html",
   "sources": [
    "https://www.elliptic.co/insights/north-korea-s-lazarus-group-likely-responsible-for-35-million-atomic-crypto-theft/",
-   "https://www.elliptic.co/blog/analysis/north-korea-linked-atomic-wallet-heist-tops-100-million"
+   "https://www.elliptic.co/blog/analysis/north-korea-linked-atomic-wallet-heist-tops-100-million",
+   "https://techcrunch.com/2023/08/23/fbi-north-korea-lazarus-crypto",
+   "https://therecord.media/north-korea-lazarus-behind-crypto-heists"
   ]
  },
  {
@@ -2996,7 +3036,8 @@
   "page": "https://czb.com/en/hacks/platypus-2023.html",
   "sources": [
    "https://www.certik.com/blog/platypus-finance-incident-analysis",
-   "https://therecord.media/defi-platform-platypus-says-nearly-9-million-in-crypto-stolen-in-flash-loan-attack"
+   "https://therecord.media/defi-platform-platypus-says-nearly-9-million-in-crypto-stolen-in-flash-loan-attack",
+   "https://www.theblock.co/news/regulation/2023-12-03-platypus-finance-hackers-cleared-of-criminal-charges-le-monde-265797"
   ]
  },
  {
@@ -3065,11 +3106,13 @@
   "assets": "Many tokens, mostly swapped to ETH and then renBTC",
   "loss_usd": 477000000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "Three people were charged in the US in January 2024 over a SIM swap that took more than $400 million from a company the press identifies as FTX",
   "page": "https://czb.com/en/hacks/ftx-unauthorised-withdrawals-2022.html",
   "sources": [
    "https://www.elliptic.co/insights/477-million-in-unauthorized-transfers-from-ftx/",
-   "https://fortune.com/2022/11/14/a-hacker-stole-400m-from-ftx-this-weekend-heres-what-we-know-so-far/"
+   "https://fortune.com/2022/11/14/a-hacker-stole-400m-from-ftx-this-weekend-heres-what-we-know-so-far/",
+   "https://www.theblock.co/post/275706/doj-charges-trio-for-400-million-sim-swapping-hack-targeting-ftx",
+   "https://www.cnbc.com/2024/02/02/three-people-indicted-in-400-million-ftx-hack-conspiracy.html"
   ]
  },
  {
@@ -3254,12 +3297,13 @@
   "assets": "WBTC, USDC, WETH and other tokens locked in the bridge",
   "loss_usd": 190000000,
   "recovered_usd": 36000000,
-  "attribution": null,
+  "attribution": "One man is charged in the US over about $2.8 million of it; hundreds of others copied the same transaction",
   "page": "https://czb.com/en/hacks/nomad-bridge-2022.html",
   "sources": [
    "https://cloud.google.com/blog/topics/threat-intelligence/dissecting-nomad-bridge-hack",
    "https://techcrunch.com/2022/08/02/nomad-chaotic-exploit-crypto/",
-   "https://immunefi.com/blog/bug-fix-reviews/hack-analysis-nomad-bridge-august-2022/"
+   "https://immunefi.com/blog/bug-fix-reviews/hack-analysis-nomad-bridge-august-2022/",
+   "https://decrypt.co/382230/israel-extradites-alleged-nomad-bridge-exploiter-to-us-over-2-8m-theft-report"
   ]
  },
  {
@@ -3593,12 +3637,14 @@
   ],
   "assets": "120,000 wETH",
   "loss_usd": 320000000,
-  "recovered_usd": null,
+  "recovered_usd": 140000000,
   "attribution": null,
   "page": "https://czb.com/en/hacks/wormhole-2022.html",
   "sources": [
    "https://techcrunch.com/2022/02/03/blockchain-bridge-wormhole-confirms-that-exploiter-stole-320-million-worth-of-crypto-assets",
-   "https://fortune.com/2022/02/04/320-million-crypto-hack-blockchain-ether-jump-trading-wormhole-refund-customer-losses"
+   "https://fortune.com/2022/02/04/320-million-crypto-hack-blockchain-ether-jump-trading-wormhole-refund-customer-losses",
+   "https://cointelegraph.com/news/jump-crypto-oasis-app-counter-exploits-wormhole-hacker-for-225m",
+   "https://blockworks.co/news/jump-crypto-wormhole-hack-recovery"
   ]
  },
  {
@@ -3826,7 +3872,7 @@
   "page": "https://czb.com/en/hacks/cream-finance-2021.html",
   "sources": [
    "https://immunefi.com/blog/bug-fix-reviews/hack-analysis-cream-finance-oct-2021/",
-   "https://tollbit.theregister.com/2021/10/28/cream_ethereum_theft/"
+   "https://www.theregister.com/2021/10/28/cream_ethereum_theft/"
   ]
  },
  {
@@ -4156,13 +4202,15 @@
    "BNB Chain"
   ],
   "assets": "Tokens across 26 liquidity pairs",
-  "loss_usd": 50000000,
+  "loss_usd": 53300000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "A man from Maryland was charged in the US in March 2026",
   "page": "https://czb.com/en/hacks/uranium-finance-2021.html",
   "sources": [
    "https://immunefi.com/blog/bug-fix-reviews/hack-analysis-uranium-finance-april-2021/",
-   "https://cointelegraph.com/news/50m-reportedly-stolen-from-bsc-based-uranium-finance"
+   "https://cointelegraph.com/news/50m-reportedly-stolen-from-bsc-based-uranium-finance",
+   "https://www.securityweek.com/us-charges-uranium-crypto-exchange-hacker/",
+   "https://cointelegraph.com/news/us-authorities-seize-31-million-tied-uranium-finance-hack-2021"
   ]
  },
  {
@@ -4288,12 +4336,14 @@
   "assets": "Bitcoin, ether, ERC-20 tokens and others from hot wallets",
   "loss_usd": 285000000,
   "recovered_usd": 239450000,
-  "attribution": null,
+  "attribution": "North Korea (Lazarus Group), per Chainalysis (February 2021)",
   "page": "https://czb.com/en/hacks/kucoin-2020.html",
   "sources": [
    "https://decrypt.co/56425/the-kucoin-hackers-successfully-took-45-million-in-crypto-says-ceo",
    "https://cointelegraph.com/news/kucoin-ceo-says-insurance-covered-16-of-losses-from-285m-hack-in-2020",
-   "https://www.theblock.co/news/markets/2020-11-11-kucoin-280m-stolen-recovered-84248"
+   "https://www.theblock.co/news/markets/2020-11-11-kucoin-280m-stolen-recovered-84248",
+   "https://forklog.com/en/chainalysis-links-lazarus-to-kucoin-hack-worth-280m/",
+   "https://www.financemagnates.com/cryptocurrency/news/chainalysis-finds-north-korean-hackers-role-in-281m-kucoin-attack/"
   ]
  },
  {
@@ -4361,13 +4411,14 @@
    "Other"
   ],
   "assets": "Several cryptocurrencies from the hot wallet",
-  "loss_usd": 32300000,
+  "loss_usd": 28000000,
   "recovered_usd": null,
   "attribution": null,
   "page": "https://czb.com/en/hacks/bitpoint-2019.html",
   "sources": [
    "https://www.securityweek.com/japan-firm-says-32-million-missing-cryptocurrency-hack",
-   "https://komonews.com/news/tech/japan-crypto-exchange-loses-32-million-of-virtual-money"
+   "https://komonews.com/news/tech/japan-crypto-exchange-loses-32-million-of-virtual-money",
+   "https://thenextweb.com/news/bitpoint-cryptocurrency-hack-bitcoin-ethereum-cash-litecoin-ripple-users"
   ]
  },
  {
@@ -4532,7 +4583,7 @@
   "attribution": null,
   "page": "https://czb.com/en/hacks/myetherwallet-dns-hijack-2018.html",
   "sources": [
-   "https://tollbit.theregister.com/2018/04/24/myetherwallet_dns_hijack/",
+   "https://www.theregister.com/2018/04/24/myetherwallet_dns_hijack/",
    "https://www.engadget.com/2018-04-25-hackers-dns-phishing-scam-cryptocurrency-myetherwallet.html",
    "https://www.internetsociety.org/blog/2018/04/amazons-route-53-bgp-hijack/"
   ]
@@ -4567,11 +4618,12 @@
   "assets": "About 523 million XEM",
   "loss_usd": 532600000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea, per private research cited by a UN panel of experts (March 2019); not an official finding",
   "page": "https://czb.com/en/hacks/coincheck-2018.html",
   "sources": [
    "https://fortune.com/2018/01/29/coincheck-japan-nem-hack/",
-   "https://www.bankinfosecurity.com/japanese-cryptocurrency-exchange-suffers-530-million-theft-a-10613"
+   "https://www.bankinfosecurity.com/japanese-cryptocurrency-exchange-suffers-530-million-theft-a-10613",
+   "https://www.cyberscoop.com/un-report-accuses-north-korean-hackers-stealing-571-million-crytocurrency-exchanges/"
   ]
  },
  {
@@ -4603,11 +4655,12 @@
   "assets": "About 4,700 BTC",
   "loss_usd": 63920000,
   "recovered_usd": null,
-  "attribution": null,
+  "attribution": "North Korea: a US indictment of February 2021 lists a US$75 million theft that month from an unnamed Slovenian crypto company, which The Block takes to be NiceHash",
   "page": "https://czb.com/en/hacks/nicehash-2017.html",
   "sources": [
    "https://fortune.com/2017/12/07/nicehash-bitcoin-hack-cryptocurrency/",
-   "https://www.trendmicro.com/vinfo/us/security/news/cyber-attacks/nicehash-marketplace-hacked-loses-64-million-in-bitcoins"
+   "https://www.trendmicro.com/vinfo/us/security/news/cyber-attacks/nicehash-marketplace-hacked-loses-64-million-in-bitcoins",
+   "https://www.theblock.co/news/regulation/2021-02-17-us-charges-north-korea-hackers-crypto-thefts-95175"
   ]
  },
  {
@@ -4625,7 +4678,7 @@
   "page": "https://czb.com/en/hacks/parity-multisig-2017.html",
   "sources": [
    "https://www.openzeppelin.com/news/on-the-parity-wallet-multisig-hack-405a8c12e8f7",
-   "https://tollbit.theregister.com/2017/07/20/us30_million_below_parity_ethereum_bug_leads_to_big_coin_heist/"
+   "https://www.theregister.com/2017/07/20/us30_million_below_parity_ethereum_bug_leads_to_big_coin_heist/"
   ]
  },
  {
@@ -4639,11 +4692,14 @@
   "assets": "119,754 BTC",
   "loss_usd": 71000000,
   "recovered_usd": null,
-  "attribution": "Ilya Lichtenstein and Heather Morgan were arrested in 2022 on money-laundering charges",
+  "attribution": "Ilya Lichtenstein, who was sentenced to five years in prison in the US in November 2024; Heather Morgan pleaded guilty to helping launder the coins",
   "page": "https://czb.com/en/hacks/bitfinex-2016.html",
   "sources": [
    "https://www.nbcnews.com/politics/justice-department/two-arrested-allegedly-trying-launder-billions-stolen-bitcoin-rcna15352",
-   "https://coindesk.com/policy/2022/02/08/us-officials-seize-bitcoin-from-2016-bitfinex-hack"
+   "https://coindesk.com/policy/2022/02/08/us-officials-seize-bitcoin-from-2016-bitfinex-hack",
+   "https://www.theregister.com/2024/11/15/bitfinix_intruder_sentenced/",
+   "https://www.theblock.co/post/334791/us-government-says-stolen-bitcoin-from-2016-bitfinex-hack-should-be-returned-to-the-exchange-in-kind",
+   "https://crypto.news/court-ordered-btc-return-to-bitfinex-sets-a-precedent-for-crypto-victim-rights/"
   ]
  },
  {
