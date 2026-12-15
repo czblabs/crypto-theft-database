@@ -1150,7 +1150,10 @@
   "sources": [
    "https://www.elliptic.co/insights/drift-protocol-exploited-for-286-million-in-suspected-dprk-linked-attack/",
    "https://www.chainalysis.com/blog/lessons-from-the-drift-hack/",
-   "https://blocksec.com/blog/newsletter-april-2026"
+   "https://blocksec.com/blog/newsletter-april-2026",
+   "https://www.drift.trade/updates/incident-recovery-update-april-16-2026-now",
+   "https://www.theblock.co/news/ecosystems/2026-10-02-drift-opens-exploit-recovery-claims-initial-payouts-just-over-1-user-losses-417581",
+   "https://crypto.news/velocity-drift-recovery-plan-shutdown/"
   ]
  },
  {
@@ -1320,6 +1323,24 @@
   ]
  },
  {
+  "date": "2025-12",
+  "name": "Holder's multisig wallet drained in stages",
+  "who": "individual",
+  "how": "key",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "ETH and a leveraged position on Aave",
+  "loss_usd": 27300000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/whale-multisig-2025.html",
+  "sources": [
+   "https://cointelegraph.com/news/attacker-seizes-whale-multisig-drains-40m-in-stages",
+   "https://www.theblock.co/post/384441/crypto-hacker-launders-more-eth-from-compromised-multisig-as-27m-exploit-unfolds-peckshield"
+  ]
+ },
+ {
   "date": "2025-11-30",
   "name": "Yearn yETH pool",
   "who": "defi",
@@ -1394,6 +1415,48 @@
   ]
  },
  {
+  "date": "2025-10",
+  "name": "Hyperliquid user (private key)",
+  "who": "individual",
+  "how": "key",
+  "chains": [
+   "Hyperliquid",
+   "Ethereum"
+  ],
+  "assets": "17.75 million DAI and 3.11 million MSYRUPUSDP",
+  "loss_usd": 21000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/hyperliquid-user-2025.html",
+  "sources": [
+   "https://www.theblock.co/post/374145/21-million-stolen-from-hyperliquid-user-after-apparent-private-key-compromise-peckshield",
+   "https://decrypt.co/343849/hyperliquid-user-loses-21-million-private-key-compromise"
+  ]
+ },
+ {
+  "date": "2025-09-24",
+  "name": "SBI Crypto",
+  "who": "service",
+  "how": "unknown",
+  "chains": [
+   "Bitcoin",
+   "Ethereum",
+   "Litecoin",
+   "Dogecoin",
+   "Bitcoin Cash"
+  ],
+  "assets": "BTC, ETH, LTC, DOGE and BCH",
+  "loss_usd": 21000000,
+  "recovered_usd": null,
+  "attribution": "ZachXBT sees similarities to North Korean thefts; nobody has confirmed who did it",
+  "page": "https://czb.com/en/hacks/sbi-crypto-2025.html",
+  "sources": [
+   "https://www.theblock.co/post/373081/japans-sbi-crypto-hit-by-21-million-exploit-funds-sent-to-tornado-cash-zachxbt",
+   "https://decrypt.co/342481",
+   "https://www.bankinfosecurity.com/cryptohack-roundup-21m-sbi-crypto-heist-a-29693"
+  ]
+ },
+ {
   "date": "2025-09-22",
   "name": "UXLINK",
   "who": "service",
@@ -1448,6 +1511,43 @@
   ]
  },
  {
+  "date": "2025-09-02",
+  "name": "Venus user (fake Zoom client)",
+  "who": "individual",
+  "how": "phishing",
+  "chains": [
+   "BNB Chain"
+  ],
+  "assets": "Stablecoins and wrapped assets deposited in Venus",
+  "loss_usd": 13500000,
+  "recovered_usd": 13500000,
+  "attribution": "North Korea (Lazarus Group), according to SlowMist's analysis",
+  "page": "https://czb.com/en/hacks/venus-user-phishing-2025.html",
+  "sources": [
+   "https://cointelegraph.com/news/venus-protocol-recovers-13-5m-stolen-phishing-attack",
+   "https://unchainedcrypto.com/venus-recovers-13-5-million-from-lazarus-linked-phishing-attack/",
+   "https://www.dlnews.com/articles/defi/venus-protocol-votes-to-liquidate-attacker-behind-13m-hack/"
+  ]
+ },
+ {
+  "date": "2025-08-19",
+  "name": "Holder of 783 BTC (fake support staff)",
+  "who": "individual",
+  "how": "phishing",
+  "chains": [
+   "Bitcoin"
+  ],
+  "assets": "783 BTC",
+  "loss_usd": 91000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/btc-support-impersonation-2025.html",
+  "sources": [
+   "https://decrypt.co/336279/bitcoin-investor-loses-91-million-to-social-engineering-scam-zachxbt",
+   "https://cointelegraph.com/news/bitcoiner-loses-91m-social-engineering-attack-zachxbt"
+  ]
+ },
+ {
   "date": "2025-08-14",
   "name": "BtcTurk",
   "who": "exchange",
@@ -1469,6 +1569,28 @@
   "sources": [
    "https://www.halborn.com/blog/post/explained-the-btcturk-hack-august-2025",
    "https://cryptoslate.com/btcturk-hack-sees-48-million-in-crypto-vanish-from-hot-wallets/"
+  ]
+ },
+ {
+  "date": "2025-07-24",
+  "name": "WOO X",
+  "who": "exchange",
+  "how": "phishing",
+  "chains": [
+   "Bitcoin",
+   "Ethereum",
+   "BNB Chain",
+   "Arbitrum"
+  ],
+  "assets": "Balances of nine user accounts",
+  "loss_usd": 14000000,
+  "recovered_usd": null,
+  "attribution": "North Korea (UNC4899, also called TraderTraitor), according to WOO X",
+  "page": "https://czb.com/en/hacks/woo-x-2025.html",
+  "sources": [
+   "https://woox.io/blog/july-24th-security-incident-post-mortem",
+   "https://www.halborn.com/blog/post/explained-the-woo-x-hack-july-2025",
+   "https://cointelegraph.com/news/woo-x-pauses-withdrawals-14-million-breach"
   ]
  },
  {
@@ -1623,6 +1745,27 @@
   ]
  },
  {
+  "date": "2025-05-08",
+  "name": "BitoPro",
+  "who": "exchange",
+  "how": "phishing",
+  "chains": [
+   "Ethereum",
+   "Tron",
+   "Solana",
+   "Polygon"
+  ],
+  "assets": "Assets in an old hot wallet",
+  "loss_usd": 11500000,
+  "recovered_usd": null,
+  "attribution": "North Korea (Lazarus Group), according to BitoPro's own investigation",
+  "page": "https://czb.com/en/hacks/bitopro-2025.html",
+  "sources": [
+   "https://www.bleepingcomputer.com/news/security/bitopro-exchange-links-lazarus-hackers-to-11-million-crypto-heist/",
+   "https://fortune.com/crypto/2025/06/03/taiwanese-crypto-exchange-bitopro-confirms-hack/"
+  ]
+ },
+ {
   "date": "2025-04-28",
   "name": "Elderly US holder bitcoin theft",
   "who": "individual",
@@ -1774,6 +1917,43 @@
   ]
  },
  {
+  "date": "2024-11-16",
+  "name": "DEXX",
+  "who": "service",
+  "how": "key",
+  "chains": [
+   "Solana"
+  ],
+  "assets": "Meme coins and SOL from at least 900 users",
+  "loss_usd": 30000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/dexx-2024.html",
+  "sources": [
+   "https://cointelegraph.com/news/solana-dexx-hack-november-2024-suspicious-wallets",
+   "https://forklog.com/news/ushherb-ot-vzloma-dexx-uvelichilsya-do-30-mln",
+   "https://www.gate.com/learn/articles/security--awareness/4764"
+  ]
+ },
+ {
+  "date": "2024-11-15",
+  "name": "Thala",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "Aptos"
+  ],
+  "assets": "Liquidity pool assets, including MOD and THL",
+  "loss_usd": 25500000,
+  "recovered_usd": 25200000,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/thala-2024.html",
+  "sources": [
+   "https://www.theblock.co/post/326937/defi-protocol-thala-recovers-25-million-following-successful-hacker-negotiation",
+   "https://www.halborn.com/blog/post/explained-the-thala-hack-november-2024"
+  ]
+ },
+ {
   "date": "2024-10-31",
   "name": "M2",
   "who": "exchange",
@@ -1810,6 +1990,62 @@
   "sources": [
    "https://cointelegraph.com/news/radiant-capital-attacker-compromised-multiple-developers-devices-post-mortem",
    "https://www.securityweek.com/radiant-capital-50-million-heist-blamed-on-north-korean-hackers/"
+  ]
+ },
+ {
+  "date": "2024-10-11",
+  "name": "Holder of 15,079 fwDETH (phishing)",
+  "who": "individual",
+  "how": "phishing",
+  "chains": [
+   "Blast"
+  ],
+  "assets": "15,079 fwDETH",
+  "loss_usd": 35000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/fwdeth-phishing-2024.html",
+  "sources": [
+   "https://www.theblock.co/post/320645/35-million-worth-of-tokens-drained-from-a-crypto-whale-in-phishing-attack",
+   "https://cryptoslate.com/crypto-whale-loses-36m-in-major-phishing-scam-causing-deth-depeg/"
+  ]
+ },
+ {
+  "date": "2024-10",
+  "name": "Seized crypto held for the US Marshals Service",
+  "who": "service",
+  "how": "unknown",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "Coins the US government had seized, including some from the 2016 Bitfinex case, per ZachXBT",
+  "loss_usd": 46000000,
+  "recovered_usd": null,
+  "attribution": "A man arrested in March 2026, whom the FBI director called a government contractor; ZachXBT had named him in January. No conviction was found",
+  "page": "https://czb.com/en/hacks/us-marshals-seized-crypto-2024.html",
+  "sources": [
+   "https://www.theblock.co/news/regulation/2026-03-05-suspect-alleged-46-million-us-marshals-crypto-theft-arrested-saint-martin-fbi-392431",
+   "https://cointelegraph.com/news/fbi-arrest-bitcoin-theft-crypto-custody-company",
+   "https://theregister.com/2026/03/06/contractor_son_crypto_arrest",
+   "https://cointelegraph.com/news/us-government-hacker-returns-most-20-million-gov"
+  ]
+ },
+ {
+  "date": "2024-09-27",
+  "name": "Holder of 12,083 spWETH (phishing)",
+  "who": "individual",
+  "how": "phishing",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "12,083 spWETH",
+  "loss_usd": 32400000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/spweth-phishing-2024.html",
+  "sources": [
+   "https://www.theblock.co/post/318574/crypto-whale-loses-over-32-million-in-apparent-phishing-attack",
+   "https://cointelegraph.com/news/user-loses-32-million-sp-weth-sophisticated-phishing-attack"
   ]
  },
  {
@@ -1866,6 +2102,24 @@
   "sources": [
    "https://cointelegraph.com/news/penpie-protocol-exploited-suffers-27-million-loss",
    "https://www.halborn.com/blog/post/explained-the-penpie-hack-september-2024"
+  ]
+ },
+ {
+  "date": "2024-08-20",
+  "name": "Holder of 55 million DAI (phishing)",
+  "who": "individual",
+  "how": "phishing",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "About 55.47 million DAI",
+  "loss_usd": 55400000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/dai-vault-phishing-2024.html",
+  "sources": [
+   "https://www.theblock.co/post/312326/hacking-55-million-dai-inferno-drainer",
+   "https://www.halborn.com/blog/post/explained-55m-dollar-whale-phishing-hack-august-2024"
   ]
  },
  {
@@ -1962,6 +2216,25 @@
   ]
  },
  {
+  "date": "2024-06-13",
+  "name": "Holograph",
+  "who": "defi",
+  "how": "insider",
+  "chains": [
+   "Other"
+  ],
+  "assets": "1 billion newly minted HLG",
+  "loss_usd": 14400000,
+  "recovered_usd": null,
+  "attribution": "A former Holograph contractor, convicted by a Paris court in November 2026",
+  "page": "https://czb.com/en/hacks/holograph-2024.html",
+  "sources": [
+   "https://cointelegraph.com/news/holograph-token-exploit-former-contractor",
+   "https://www.bleepingcomputer.com/news/legal/hackers-linked-to-14m-holograph-crypto-heist-arrested-in-italy/",
+   "https://cryptobriefing.com/holograph-employee-sentenced-hlg-token-mint/"
+  ]
+ },
+ {
   "date": "2024-06-10",
   "name": "UwU Lend",
   "who": "defi",
@@ -1977,6 +2250,26 @@
   "sources": [
    "https://cointelegraph.com/news/uwu-lend-second-hack-20m-reimbursement",
    "https://cryptoslate.com/hacker-drains-19-5-million-from-uwu-lend-in-price-oracle-exploit/"
+  ]
+ },
+ {
+  "date": "2024-06-04",
+  "name": "Lykke",
+  "who": "exchange",
+  "how": "unknown",
+  "chains": [
+   "Bitcoin",
+   "Ethereum"
+  ],
+  "assets": "158 BTC, 2,161 ETH and other coins",
+  "loss_usd": 22800000,
+  "recovered_usd": null,
+  "attribution": "North Korea, per the UK Treasury's sanctions office (OFSI); other researchers say the evidence is not enough to be sure",
+  "page": "https://czb.com/en/hacks/lykke-2024.html",
+  "sources": [
+   "https://crypto.news/lazarus-23m-crypto-theft-silenced-a-british-start-up/",
+   "https://cointelegraph.com/news/lykke-crypto-exchange-acknowledges-hack-halting-withdrawals",
+   "https://www.dlnews.com/articles/defi/little-known-crypto-exchange-suffers-22-million-dollar-hack/"
   ]
  },
  {
@@ -2072,6 +2365,29 @@
   ]
  },
  {
+  "date": "2024-04-29",
+  "name": "Rain",
+  "who": "exchange",
+  "how": "phishing",
+  "chains": [
+   "Bitcoin",
+   "Ethereum",
+   "Solana",
+   "XRP Ledger"
+  ],
+  "assets": "BTC, ETH, SOL, XRP and other tokens",
+  "loss_usd": 14800000,
+  "recovered_usd": null,
+  "attribution": "North Korea (Lazarus Group), per a US investigation reported by SecurityLab",
+  "page": "https://czb.com/en/hacks/rain-2024.html",
+  "sources": [
+   "https://www.theblock.co/news/regulation/2024-05-13-crypto-exchange-rain-likely-exploited-for-14-8-million-zachxbt-294036",
+   "https://www.halborn.com/blog/post/explained-the-rain-exchange-hack-may-2024",
+   "https://cointelegraph.com/news/rain-exchange-hacker-launders-eth-tornado-cash",
+   "https://www.securitylab.ru/news/554639.php"
+  ]
+ },
+ {
   "date": "2024-04-19",
   "name": "Hedgey Finance",
   "who": "defi",
@@ -2128,6 +2444,24 @@
   ]
  },
  {
+  "date": "2024-03-23",
+  "name": "Curio",
+  "who": "defi",
+  "how": "governance",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "CGT governance tokens",
+  "loss_usd": 16000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/curio-2024.html",
+  "sources": [
+   "https://www.theblock.co/post/284405/curio-exploit-16-million-usd",
+   "https://www.halborn.com/blog/post/explained-the-curio-hack-march-2024"
+  ]
+ },
+ {
   "date": "2024-02-09",
   "name": "PlayDapp",
   "who": "service",
@@ -2181,6 +2515,24 @@
   "sources": [
    "https://krebsonsecurity.com/2025/03/feds-link-150m-cyberheist-to-2022-lastpass-hacks/",
    "https://www.theblock.co/news/regulation/2024-12-16-lastpass-threat-actor-drains-5-4-million-in-crypto-from-over-40-victim-addresses-zachxbt-331118"
+  ]
+ },
+ {
+  "date": "2024-01-27",
+  "name": "Somesing",
+  "who": "service",
+  "how": "unknown",
+  "chains": [
+   "Klaytn"
+  ],
+  "assets": "730 million SSX",
+  "loss_usd": 11580000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/somesing-2024.html",
+  "sources": [
+   "https://www.theblock.co/post/274766/south-koreas-crypto-karaoke-platform-hacked-for-over-11-5-million",
+   "https://crypto.news/crypto-karaoke-platform-hacked-for-over-11-5m/"
   ]
  },
  {
@@ -2253,11 +2605,12 @@
   "assets": "Liquidity in Elastic pools",
   "loss_usd": 48000000,
   "recovered_usd": 4670000,
-  "attribution": null,
+  "attribution": "A Canadian man charged by the US Justice Department in February 2025, who was then still at large",
   "page": "https://czb.com/en/hacks/kyberswap-elastic-2023.html",
   "sources": [
    "https://blocksec.com/blog/kyberswap-incident-masterful-exploitation-of-rounding-errors-with-exceedingly-subtle-calculations",
-   "https://www.theblock.co/post/264756/kyberswap-recovers-4-7-million-after-exploit"
+   "https://www.theblock.co/post/264756/kyberswap-recovers-4-7-million-after-exploit",
+   "https://www.theblock.co/post/338628/canadian-charged-with-theft-of-65-million-worth-of-crypto-from-kyberswap-indexed-finance-remains-at-large"
   ]
  },
  {
@@ -2374,6 +2727,24 @@
    "https://www.securityweek.com/north-korean-hackers-steal-53-million-in-cryptocurrency-from-coinex/",
    "https://cointelegraph.com/news/coinex-compromised-private-keys-behind-70-million-hack",
    "https://www.elliptic.co/insights/how-the-lazarus-group-is-stepping-up-crypto-hacks-and-changing-its-tactics/"
+  ]
+ },
+ {
+  "date": "2023-09-06",
+  "name": "Holder of stETH and rETH (phishing)",
+  "who": "individual",
+  "how": "phishing",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "9,579 stETH and 4,851 rETH",
+  "loss_usd": 24000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/steth-reth-phishing-2023.html",
+  "sources": [
+   "https://www.theblock.co/post/249643/individual-loses-24-million-in-likely-crypto-phishing-attack",
+   "https://cointelegraph.com/news/whale-loses-24-million-in-crypto-phishing-attack"
   ]
  },
  {
@@ -2554,6 +2925,25 @@
   ]
  },
  {
+  "date": "2023-04-13",
+  "name": "Yearn Finance (old yUSDT)",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "USDC, DAI, BUSD, TUSD, USDT and USDP",
+  "loss_usd": 11600000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/yearn-yusdt-2023.html",
+  "sources": [
+   "https://cointelegraph.com/news/hacker-mints-1-quadrillion-yusdt-after-exploiting-old-yearn-finance-contract",
+   "https://www.certik.com/blog/earnings-misconfigured-yearn-finance-exploit-explained",
+   "https://www.halborn.com/blog/post/explained-the-yearn-finance-hack-april-2023"
+  ]
+ },
+ {
   "date": "2023-04-08",
   "name": "GDAC",
   "who": "exchange",
@@ -2625,6 +3015,43 @@
   "sources": [
    "https://immunefi.com/blog/bug-fix-reviews/hack-analysis-bonqdao-february-2023/",
    "https://www.bankinfosecurity.com/how-much-did-bonqdao-lose-in-smart-contracts-hack-a-21098"
+  ]
+ },
+ {
+  "date": "2022-12-01",
+  "name": "Ankr and Helio Protocol",
+  "who": "defi",
+  "how": "key",
+  "chains": [
+   "BNB Chain"
+  ],
+  "assets": "BNB liquidity behind aBNBc, and about 15 million BUSD",
+  "loss_usd": 20000000,
+  "recovered_usd": null,
+  "attribution": "A former team member, according to Ankr",
+  "page": "https://czb.com/en/hacks/ankr-helio-2022.html",
+  "sources": [
+   "https://www.theblock.co/post/191668/attackers-pocket-20-million-in-exploits-on-ankr-and-helio",
+   "https://cointelegraph.com/news/ankr-says-ex-employee-caused-5m-exploit-vows-to-improve-security",
+   "https://www.halborn.com/blog/post/explained-the-ankr-and-helio-hacks-november-2022"
+  ]
+ },
+ {
+  "date": "2022-12",
+  "name": "3Commas API key leak",
+  "who": "service",
+  "how": "key",
+  "chains": [
+   "Other"
+  ],
+  "assets": "Balances in users' exchange accounts",
+  "loss_usd": 14800000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/3commas-api-keys-2022.html",
+  "sources": [
+   "https://decrypt.co/118094/after-repeated-denials-3commas-admits-it-was-source-for-earlier-hacks",
+   "https://siliconangle.com/2022/12/29/crypto-trading-service-3commas-confirms-massive-api-key-leak-hack/"
   ]
  },
  {
@@ -2704,6 +3131,25 @@
   ]
  },
  {
+  "date": "2022-10-27",
+  "name": "Team Finance",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "Locked liquidity of four projects, including CAW and TSUKA",
+  "loss_usd": 14500000,
+  "recovered_usd": 7000000,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/team-finance-2022.html",
+  "sources": [
+   "https://cointelegraph.com/news/team-finance-hacker-returns-7m-to-associated-projects-after-exploit",
+   "https://cointelegraph.com/news/team-finance-exploited-for-14-5m-during-protocol-migration-despite-contract-audit",
+   "https://www.halborn.com/blog/post/explained-the-team-finance-hack-october-2022"
+  ]
+ },
+ {
   "date": "2022-10-11",
   "name": "Mango Markets",
   "who": "defi",
@@ -2738,6 +3184,26 @@
   "sources": [
    "https://www.theblock.co/post/175437/biance-bnb-chain-is-back-up-after-bridge-exploit",
    "https://www.bnbchain.org/en/blog/bnb-chain-ecosystem-update"
+  ]
+ },
+ {
+  "date": "2022-10-01",
+  "name": "Transit Swap",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "BNB Chain",
+   "Ethereum"
+  ],
+  "assets": "Tokens users had approved for Transit Swap",
+  "loss_usd": 28900000,
+  "recovered_usd": 18900000,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/transit-swap-2022.html",
+  "sources": [
+   "https://www.bitdefender.com/en-au/blog/hotforsecurity/crypto-exchange-finds-location-data-on-hacker-recovers-some-stolen-funds",
+   "https://cointelegraph.com/news/transit-swap-hacker-returns-70-of-23m-in-stolen-funds",
+   "https://www.theblock.co/post/174307/hacker-returns-70-of-21-million-taken-from-transit-swap-dex"
   ]
  },
  {
@@ -2816,6 +3282,63 @@
   ]
  },
  {
+  "date": "2022-06-05",
+  "name": "Maiar Exchange (Elrond)",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "MultiversX"
+  ],
+  "assets": "About 1.65 million EGLD",
+  "loss_usd": 113000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/maiar-exchange-2022.html",
+  "sources": [
+   "https://cointelegraph.com/news/maiar-decentralized-crypto-exchange-goes-offline-after-bug-discovery",
+   "https://www.vice.com/en/article/decentralized-crypto-exchange-maiar-offline-after-hacker-steals-dollar113m/"
+  ]
+ },
+ {
+  "date": "2022-06",
+  "name": "Optimism tokens sent to Wintermute",
+  "who": "service",
+  "how": "contract",
+  "chains": [
+   "Optimism"
+  ],
+  "assets": "20 million OP",
+  "loss_usd": 14600000,
+  "recovered_usd": 12400000,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/optimism-wintermute-op-2022.html",
+  "sources": [
+   "https://www.theblock.co/news/ecosystems/2022-06-08-attacker-snipes-20-million-op-tokens-intended-for-wintermute-loan-150966",
+   "https://www.theblock.co/news/regulation/2022-06-10-hacker-returns-17-million-op-tokens-151344",
+   "https://cointelegraph.com/news/optimism-loses-20m-tokens-after-l1-and-l2-confusion-exploited"
+  ]
+ },
+ {
+  "date": "2022-05-12",
+  "name": "Venus and Blizz Finance (LUNA price feed)",
+  "who": "defi",
+  "how": "oracle",
+  "chains": [
+   "BNB Chain",
+   "Avalanche"
+  ],
+  "assets": "Assets borrowed against LUNA that was nearly worthless",
+  "loss_usd": 19500000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/venus-blizz-luna-2022.html",
+  "sources": [
+   "https://therecord.media/collapse-of-luna-cryptocurrency-leads-to-11-million-exploit-on-venus-protocol/",
+   "https://cointelegraph.com/news/defi-protocols-declare-losses-as-attackers-exploit-luna-price-feed-discrepancy",
+   "https://www.halborn.com/blog/post/explained-the-luna-price-dip-exploits-may-2022"
+  ]
+ },
+ {
   "date": "2022-04-30",
   "name": "Saddle Finance",
   "who": "defi",
@@ -2853,6 +3376,25 @@
   ]
  },
  {
+  "date": "2022-04-28",
+  "name": "Deus Finance",
+  "who": "defi",
+  "how": "oracle",
+  "chains": [
+   "Fantom"
+  ],
+  "assets": "Assets borrowed against the DEI stablecoin",
+  "loss_usd": 13400000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/deus-finance-2022.html",
+  "sources": [
+   "https://therecord.media/more-than-13-million-stolen-from-defi-platform-deus-finance/",
+   "https://www.theblock.co/post/143969/defi-protocol-deus-dao-exploited-for-13-million",
+   "https://www.bankinfosecurity.com/defi-platform-deus-suffers-second-exploit-in-2-months-a-18988"
+  ]
+ },
+ {
   "date": "2022-04-17",
   "name": "Beanstalk",
   "who": "defi",
@@ -2868,6 +3410,42 @@
   "sources": [
    "https://www.certik.com/blog/revisiting-beanstalk-farms-exploit",
    "https://cointelegraph.com/news/beanstalk-farms-loses-182m-in-defi-governance-exploit"
+  ]
+ },
+ {
+  "date": "2022-04-12",
+  "name": "Elephant Money",
+  "who": "defi",
+  "how": "oracle",
+  "chains": [
+   "BNB Chain"
+  ],
+  "assets": "About 27,416 BNB",
+  "loss_usd": 11200000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/elephant-money-2022.html",
+  "sources": [
+   "https://therecord.media/hackers-steal-more-than-11-million-from-elephant-money-defi-platform/",
+   "https://www.blocktempo.com/elephant-money-attacked-by-flash-loan/"
+  ]
+ },
+ {
+  "date": "2022-04-02",
+  "name": "Inverse Finance",
+  "who": "defi",
+  "how": "oracle",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "DOLA, ETH, WBTC and YFI",
+  "loss_usd": 15600000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/inverse-finance-2022.html",
+  "sources": [
+   "https://therecord.media/more-than-15-million-stolen-after-hackers-exploit-defi-platform-inverse-finance",
+   "https://www.theblock.co/news/defi/2022-04-02-defi-protocol-inverse-finance-suffers-exploit-loss-of-15-million-in-crypto-140318"
   ]
  },
  {
@@ -2906,6 +3484,83 @@
   "sources": [
    "https://www.theblock.co/news/defi/2022-03-23-stablecoin-cashio-on-solana-exploited-for-28-million-in-infinite-mint-glitch-138934",
    "https://www.certik.com/blog/cashio-app-incident-analysis"
+  ]
+ },
+ {
+  "date": "2022-03-15",
+  "name": "Agave and Hundred Finance",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "Gnosis"
+  ],
+  "assets": "WETH, WBTC, LINK, USDC, GNO and wxDAI",
+  "loss_usd": 11000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/agave-hundred-finance-2022.html",
+  "sources": [
+   "https://www.theblock.co/post/137932/defi-protocols-agave-and-hundred-finance-exploited-on-gnosis-chain-for-11-million",
+   "https://cointelegraph.com/news/unlucky-agave-and-hundred-finance-defi-protocols-exploited-for-11m"
+  ]
+ },
+ {
+  "date": "2022-02-10",
+  "name": "Dego Finance and Cocos-BCX",
+  "who": "defi",
+  "how": "key",
+  "chains": [
+   "Ethereum",
+   "BNB Chain",
+   "Cronos"
+  ],
+  "assets": "Liquidity the teams had put into Uniswap and PancakeSwap",
+  "loss_usd": 10000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/dego-cocos-bcx-2022.html",
+  "sources": [
+   "https://forklog.com/en/hackers-attacked-the-defi-protocol-dego-finance/",
+   "https://cryptopotato.com/defi-project-dego-finance-hacked-exploiters-reportedly-drain-over-10m/"
+  ]
+ },
+ {
+  "date": "2022-02-08",
+  "name": "Superfluid",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "Polygon"
+  ],
+  "assets": "QI, WETH, USDC and other tokens streamed through Superfluid",
+  "loss_usd": 13000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/superfluid-2022.html",
+  "sources": [
+   "https://www.halborn.com/blog/post/explained-the-superfluid-hack-february-2022",
+   "https://forklog.com/en/qidao-defi-protocol-loses-13-million-in-hack/",
+   "https://decrypt.co/92375/vesting-contract-polygon-defi-protocol-qidao-exploited-13-million"
+  ]
+ },
+ {
+  "date": "2022-02-08",
+  "name": "IRA Financial Trust (accounts at Gemini)",
+  "who": "service",
+  "how": "key",
+  "chains": [
+   "Bitcoin",
+   "Ethereum"
+  ],
+  "assets": "$21M of BTC and $15M of ETH from customers' retirement accounts",
+  "loss_usd": 36000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/ira-financial-2022.html",
+  "sources": [
+   "https://fortune.com/2022/06/07/ira-financial-gemini-lawsuit-37-million-crypto-heist-retirement-accounts/",
+   "https://www.investmentnews.com/alternatives/hackers-snagged-36-million-in-cryptocurrency-in-breach-of-ira-financial/217308",
+   "https://decrypt.co/92950/gemini-client-ira-financial-hacked-36m-bitcoin-ethereum-report"
   ]
  },
  {
@@ -2986,6 +3641,24 @@
   ]
  },
  {
+  "date": "2022-01-10",
+  "name": "Lympo",
+  "who": "service",
+  "how": "unknown",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "165.2 million LMT",
+  "loss_usd": 18700000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/lympo-2022.html",
+  "sources": [
+   "https://cointelegraph.com/news/animoca-brands-lympo-nft-platform-hacked-for-18-7-million",
+   "https://securityaffairs.com/126766/cyber-crime/lympo-ntf-platform-hacked.html"
+  ]
+ },
+ {
   "date": "2021-12-18",
   "name": "Grim Finance",
   "who": "defi",
@@ -3001,6 +3674,26 @@
   "sources": [
    "https://cointelegraph.com/news/defi-protocol-grim-finance-lost-30m-in-5x-reentrancy-hack",
    "https://www.halborn.com/blog/post/explained-the-grim-finance-hack-december-2021"
+  ]
+ },
+ {
+  "date": "2021-12-12",
+  "name": "Vulcan Forged",
+  "who": "service",
+  "how": "key",
+  "chains": [
+   "Ethereum",
+   "Polygon"
+  ],
+  "assets": "About 4.5 million PYR from 96 user wallets",
+  "loss_usd": 140000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/vulcan-forged-2021.html",
+  "sources": [
+   "https://www.theblock.co/post/127270/96-private-keys-stolen-from-vulcan-forged-in-140-million-theft",
+   "https://www.vice.com/en/article/hackers-steal-dollar140-million-from-users-of-crypto-gaming-company/",
+   "https://cryptobriefing.com/nft-marketplace-vulcan-forged-hacked-for-140m/"
   ]
  },
  {
@@ -3061,6 +3754,25 @@
   ]
  },
  {
+  "date": "2021-11-30",
+  "name": "MonoX Finance",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "Ethereum",
+   "Polygon"
+  ],
+  "assets": "$18.2M of WETH, $10.5M of MATIC and other tokens",
+  "loss_usd": 31000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/monox-finance-2021.html",
+  "sources": [
+   "https://www.theblock.co/news/regulation/2021-11-30-31-million-stolen-from-monox-on-polygon-and-ethereum-in-latest-defi-hack-125780",
+   "https://cryptobriefing.com/monox-finance-drained-of-31m-in-latest-defi-hack/"
+  ]
+ },
+ {
   "date": "2021-11-05",
   "name": "bZx",
   "who": "defi",
@@ -3078,6 +3790,25 @@
    "https://therecord.media/hacker-steals-55-million-from-bzx-defi-platform/",
    "https://securityaffairs.com/124266/cyber-crime/bzx-defi-platform-hacked.html",
    "https://www.halborn.com/blog/post/explained-the-bzx-hack-november-2021"
+  ]
+ },
+ {
+  "date": "2021-10-30",
+  "name": "BXH (Boy X Highspeed)",
+  "who": "defi",
+  "how": "key",
+  "chains": [
+   "BNB Chain"
+  ],
+  "assets": "Tokens held by BXH on BNB Chain",
+  "loss_usd": 139000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/bxh-2021.html",
+  "sources": [
+   "https://forkast.news/bxh-exploit-estimated-139m-admin-key-leakage/",
+   "https://www.halborn.com/blog/post/explained-the-bxh-exchange-hack-october-2021",
+   "https://kr-asia.com/daily-digest-calling-all-blockchain-sleuths"
   ]
  },
  {
@@ -3099,6 +3830,43 @@
   ]
  },
  {
+  "date": "2021-10-14",
+  "name": "Indexed Finance",
+  "who": "defi",
+  "how": "oracle",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "Tokens behind the DEFI5 and CC10 index funds",
+  "loss_usd": 16000000,
+  "recovered_usd": null,
+  "attribution": "A Canadian man charged by the US Justice Department in February 2025, who was then still at large",
+  "page": "https://czb.com/en/hacks/indexed-finance-2021.html",
+  "sources": [
+   "https://decrypt.co/83681/defi-protocol-indexed-finance-hacked-for-16-million-team-finds-hacker",
+   "https://blocksec.com/blog/the-analysis-of-indexed-finance-security-incident",
+   "https://www.theblock.co/post/338628/canadian-charged-with-theft-of-65-million-worth-of-crypto-from-kyberswap-indexed-finance-remains-at-large"
+  ]
+ },
+ {
+  "date": "2021-10",
+  "name": "Mirror Protocol",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "Terra"
+  ],
+  "assets": "Collateral locked in Mirror, including UST",
+  "loss_usd": 90000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/mirror-protocol-2021.html",
+  "sources": [
+   "https://www.theblock.co/post/149342/a-90-million-defi-exploit-on-terra-went-unnoticed-for-seven-months",
+   "https://therecord.media/mirror-protocol-suffers-2-million-exploit-after-90-million-stolen-in-october"
+  ]
+ },
+ {
   "date": "2021-09-20",
   "name": "Vee Finance",
   "who": "defi",
@@ -3115,6 +3883,62 @@
    "https://cointelegraph.com/news/defi-platform-vee-finance-exploited-for-35m-on-avalanche-blockchain",
    "https://decrypt.co/81400/avalanche-defi-platform-vee-finance-suffers-35m-hack",
    "https://www.halborn.com/blog/post/explained-the-vee-finance-hack-september-2021"
+  ]
+ },
+ {
+  "date": "2021-09-19",
+  "name": "pNetwork (pBTC on BNB Chain)",
+  "who": "bridge",
+  "how": "contract",
+  "chains": [
+   "BNB Chain",
+   "Bitcoin"
+  ],
+  "assets": "277 BTC, most of the collateral behind pBTC",
+  "loss_usd": 12700000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/pnetwork-2021.html",
+  "sources": [
+   "https://cointelegraph.com/news/latest-defi-hack-targeting-bsc-sees-12-7m-in-bitcoin-stolen-from-pnetwork",
+   "https://www.halborn.com/blog/post/explained-the-pnetwork-hack-september-2021"
+  ]
+ },
+ {
+  "date": "2021-08-30",
+  "name": "Cream Finance (AMP)",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "418,311,571 AMP and 1,308.09 ETH",
+  "loss_usd": 18800000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/cream-finance-amp-2021.html",
+  "sources": [
+   "https://www.theblock.co/news/defi/2021-08-30-creamfinance-exploited-in-18-8-million-flash-loan-attack-116055",
+   "https://www.theregister.com/2021/08/31/cream_finance_theft/"
+  ]
+ },
+ {
+  "date": "2021-08-28",
+  "name": "Bilaxy",
+  "who": "exchange",
+  "how": "unknown",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "About 295 ERC-20 tokens in a hot wallet",
+  "loss_usd": 21000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/bilaxy-2021.html",
+  "sources": [
+   "https://cointelegraph.com/news/bilaxy-exchange-suspends-website-after-erc-20-hot-wallet-hack",
+   "https://www.pymnts.com/cryptocurrency/2021/crypto-exchange-bilaxy-loses-21m-in-hack/",
+   "https://blog.merklescience.com/hacktrack/hack-track-analysis-of-the-bilaxy-exchange-hack"
   ]
  },
  {
@@ -3154,6 +3978,24 @@
   "sources": [
    "https://www.theblock.co/news/regulation/2021-08-12-poly-network-hacker-returns-nearly-all-of-the-611-million-in-stolen-funds-114390",
    "https://www.cnbc.com/2021/08/23/poly-network-hacker-returns-remaining-cryptocurrency.html"
+  ]
+ },
+ {
+  "date": "2021-08-04",
+  "name": "Popsicle Finance (Sorbetto Fragola)",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "Assets in the Sorbetto Fragola pools",
+  "loss_usd": 20700000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/popsicle-finance-2021.html",
+  "sources": [
+   "https://www.halborn.com/blog/post/explained-the-popsicle-finance-hack-august-2021",
+   "https://forklog.com/en/hacker-drains-more-than-20-million-from-the-popsicle-finance-defi-protocol/"
   ]
  },
  {
@@ -3232,6 +4074,80 @@
   ]
  },
  {
+  "date": "2021-05-16",
+  "name": "bEarn Fi",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "BNB Chain"
+  ],
+  "assets": "BUSD in the Alpaca strategy vault",
+  "loss_usd": 10850000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/bearn-fi-2021.html",
+  "sources": [
+   "https://forklog.com/en/defi-protocol-bearn-fi-loses-11-million-in-a-hack/",
+   "https://cryptoslate.com/defi-platform-bearn-fi-promises-105-compensation-after-10-million-hack-but-is-it-the-right-thing/"
+  ]
+ },
+ {
+  "date": "2021-05-12",
+  "name": "xToken",
+  "who": "defi",
+  "how": "oracle",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "ETH, BNT and SNX from the xSNXa and xBNTa pools",
+  "loss_usd": 24500000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/xtoken-2021.html",
+  "sources": [
+   "https://www.theblock.co/post/104667/defi-protocol-xtoken-exploit-attack",
+   "https://forklog.com/en/news/defi-protocol-xtoken-loses-25-million-in-hack",
+   "https://cointelegraph.com/news/beleaguered-defi-project-xtoken-suffers-second-major-exploit-since-may"
+  ]
+ },
+ {
+  "date": "2021-05-08",
+  "name": "Rari Capital (Ethereum pool)",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "ETH in the Rari Ethereum pool",
+  "loss_usd": 11000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/rari-capital-2021.html",
+  "sources": [
+   "https://www.halborn.com/blog/post/explained-the-rari-capital-hack-may-2021",
+   "https://cointelegraph.com/news/rari-capital-falls-victim-to-11-million-exploit",
+   "https://forklog.com/en/defi-project-rari-capital-lost-about-11-million-in-a-hack/"
+  ]
+ },
+ {
+  "date": "2021-05-02",
+  "name": "Spartan Protocol",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "BNB Chain"
+  ],
+  "assets": "The SPARTA/WBNB liquidity pool",
+  "loss_usd": 30000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/spartan-protocol-2021.html",
+  "sources": [
+   "https://www.halborn.com/blog/post/explained-the-spartan-protocol-hack-may-2021",
+   "https://cointelegraph.com/news/spartan-protocol-exploit-results-in-loss-of-30m"
+  ]
+ },
+ {
   "date": "2021-04-28",
   "name": "Uranium Finance",
   "who": "defi",
@@ -3269,6 +4185,24 @@
   ]
  },
  {
+  "date": "2021-02-27",
+  "name": "Furucombo",
+  "who": "defi",
+  "how": "contract",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "ETH and ERC-20 tokens that users had approved for Furucombo",
+  "loss_usd": 14000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/furucombo-2021.html",
+  "sources": [
+   "https://www.theblock.co/news/defi/2021-02-27-defi-building-block-service-furucombo-exploited-for-14m-96572",
+   "https://www.halborn.com/blog/post/explained-the-furucombo-evil-contract-hack-feb-2021"
+  ]
+ },
+ {
   "date": "2021-02-13",
   "name": "Alpha Homora V2 and Cream Iron Bank",
   "who": "defi",
@@ -3285,6 +4219,25 @@
    "https://cointelegraph.com/news/alpha-homora-loses-37-million-following-iron-bank-exploit",
    "https://halborn.com/explained-the-alpha-homora-defi-hack-feb-2021",
    "https://thedefiant.io/news/defi/cream-and-alpha-finance-get-hacked-for-37-5m"
+  ]
+ },
+ {
+  "date": "2021-02-04",
+  "name": "Yearn Finance (v1 yDAI vault)",
+  "who": "defi",
+  "how": "oracle",
+  "chains": [
+   "Ethereum"
+  ],
+  "assets": "DAI held in the v1 yDAI vault",
+  "loss_usd": 11000000,
+  "recovered_usd": null,
+  "attribution": null,
+  "page": "https://czb.com/en/hacks/yearn-v1-ydai-2021.html",
+  "sources": [
+   "https://www.halborn.com/blog/post/explained-the-yearn-v1-ydai-hack-feb-2021",
+   "https://www.theblock.co/linked/93818/yearn-finance-dai-pool-defi-exploit-attack",
+   "https://cointelegraph.com/news/curve-liquidity-providers-see-3m-windfall-from-11m-yearn-finance-exploit"
   ]
  },
  {
