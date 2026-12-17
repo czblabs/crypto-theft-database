@@ -48,7 +48,7 @@ def card(rows, today):
 def main():
     out = pathlib.Path(sys.argv[1])
     (out / "data").mkdir(parents=True, exist_ok=True)
-    files = {f"data/{name}": (ROOT / "data" / name).read_bytes() for name in ("incidents.csv", "incidents.json")}
+    files = {f"data/{name}": (ROOT / "data" / name).read_bytes() for name in ("incidents.csv", "incidents.json", "iphone-flaws.csv", "iphone-flaws.json")}
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
     files["README.md"] = card(json.loads(files["data/incidents.json"]), today).encode("utf-8")
     for name, content in files.items():

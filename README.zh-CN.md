@@ -34,8 +34,10 @@
 |---|---|
 | `data/incidents.csv` | 每起一行，UTF-8 |
 | `data/incidents.json` | 内容相同，`chains` 和 `sources` 是列表，空值写成 `null` |
+| `data/iphone-flaws.csv` | iPhone 钱包被盗背后的系统漏洞和攻击工具，每个一行，见「iPhone 漏洞」 |
+| `data/iphone-flaws.json` | 同样的漏洞，另有各 iOS 版本该做什么、谁在用这些工具、报告里点名的钱包 |
 
-每周一自动从 czb.com 同步一次，再同步到 [Hugging Face](https://huggingface.co/datasets/czbweb3/crypto-theft-database)；[Kaggle](https://www.kaggle.com/datasets/czbweb3/crypto-theft-database) 每周从这个仓库取一次文件。文件内容是英文，中文的经过写在网站的详情页里。
+每周一自动从 czb.com 同步一次，再同步到 [Hugging Face](https://huggingface.co/datasets/czbweb3/crypto-theft-database)；[Kaggle](https://www.kaggle.com/datasets/czbweb3/crypto-theft-database) 每周从这个仓库取一次两个案件文件。文件内容是英文，中文的经过写在网站的详情页里。
 
 ## 字段
 
@@ -56,6 +58,29 @@
 **`who`**：`exchange` 交易所，`bridge` 跨链桥，`defi` DeFi 协议，`wallet` 钱包，`individual` 个人与大户，`service` 其他公司，`chain` 公链与代币。
 
 **`how`**：`key` 私钥泄露，`signing` 签名环节被利用（私钥没丢，但签名的人或系统批准了被动过手脚的交易），`contract` 合约漏洞，`oracle` 价格操纵，`governance` 治理攻击，`supply_chain` 供应链与前端劫持，`phishing` 钓鱼与社工，`weak_key` 弱随机数，`insider` 内部人员，`unknown` 原因未公开。
+
+## iPhone 漏洞
+
+`data/iphone-flaws.csv` 和 `.json` 来自 [iPhone 盗币漏洞一览](https://czb.com/hacks/iphone.html)。它们不是被盗案件，列的是 iPhone 钱包被盗背后的系统漏洞和攻击工具，以及怎么防。不含攻击代码和攻击步骤。内容是英文。
+
+| 字段（CSV） | 含义 |
+|---|---|
+| `key` | 简称 |
+| `name` | 漏洞或工具的名字 |
+| `public` | 公开的日期 |
+| `needs` | `web`：旧系统打开网页就可能中招；`app`：手机里要先有恶意应用在运行 |
+| `fixed` | `yes`：苹果修了；`said`：别人说已堵上，苹果没说；`open`：没有修复消息 |
+| `versions` | 影响的 iOS 版本，按发现者或安全公司公布的写 |
+| `way_in` | 怎么中招 |
+| `takes` | 能拿到什么 |
+| `fix` | 修好没有、在哪个版本修的 |
+| `stolen` | 有没有已知的被盗 |
+| `what_to_do` | 该做什么 |
+| `case` | 本库里对应的案件页，没有就空着 |
+| `page` | czb.com 上对应的段落 |
+| `sources` | 出处链接，用空格隔开 |
+
+JSON 里除了这些漏洞（`sources` 是列表），还有 `by_ios`（各 iOS 版本该做什么）、`findings`（安全公司查到的、谁在用这些工具）、`wallets_named`（这些报告点名的钱包应用；被点名不代表应用本身有漏洞）和 `claims`（还没有证据的说法，以及出处怎么说）。
 
 ## 收录标准
 

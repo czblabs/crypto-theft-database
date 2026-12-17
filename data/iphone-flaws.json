@@ -1,0 +1,269 @@
+{
+ "title": "iPhone flaws used to steal crypto",
+ "page": "https://czb.com/en/hacks/iphone.html",
+ "checked": "2026-12-18",
+ "publisher": "CZB, https://czb.com/en/",
+ "license": "CC BY 4.0",
+ "latest_ios": {
+  "ios27": "27.3",
+  "ios26": "26.7.3",
+  "ios18": "18.7.12",
+  "ios16": "16.7.16",
+  "ios15": "15.8.8"
+ },
+ "codes": {
+  "needs": {
+   "web": "A web page can be enough",
+   "app": "Needs a malicious app first"
+  },
+  "fixed": {
+   "yes": "Fixed",
+   "said": "Developers say closed, Apple silent",
+   "open": "No word of a fix"
+  }
+ },
+ "flaws": [
+  {
+   "key": "hotd0g",
+   "name": "hotd0g",
+   "public": "2026-12-11",
+   "needs": "app",
+   "fixed": "open",
+   "versions": "iOS 15.0 to the 27.3 release candidate, according to the researcher.",
+   "way_in": "A malicious app has to be running on the phone. Binance says that opening a web page is not enough.",
+   "takes": "Files of other apps, and photos. The researcher says it cannot read the keychain.",
+   "fix": "No word. iOS 27.3 came out on 14 December; its security notes do not mention hotd0g, and Apple has not commented.",
+   "stolen": "No confirmed case.",
+   "what_to_do": "Delete apps from unknown sources and remove recovery phrases from Photos and Notes.",
+   "case": null,
+   "page": "https://czb.com/en/hacks/iphone.html#hotd0g",
+   "sources": [
+    "https://github.com/lostfnm/hotd0g",
+    "https://chaincatcher.com/article/2312978",
+    "https://thenextweb.com/news/ios-27-3-private-relay-ip-leak-hotd0g-zero-day"
+   ]
+  },
+  {
+   "key": "worse_query",
+   "name": "worse_query",
+   "public": "2026-11-08",
+   "needs": "app",
+   "fixed": "said",
+   "versions": "iOS 26.0 to 26.7.2, and 27.2, according to the person who published it.",
+   "way_in": "A malicious app has to be running on the phone.",
+   "takes": "Files of other apps.",
+   "fix": "The person who published it says 27.2.1 did not close it. The developers of another tool say 27.3 beta 2 did. Apple has said nothing.",
+   "stolen": "No confirmed case.",
+   "what_to_do": "Update to the newest system and delete apps from unknown sources.",
+   "case": null,
+   "page": "https://czb.com/en/hacks/iphone.html#worse_query",
+   "sources": [
+    "https://github.com/forcequitOS/worse_query",
+    "https://iphonewired.com/jailbreak/1200356/",
+    "https://securityonline.info/worse-query-ios-vulnerability/"
+   ]
+  },
+  {
+   "key": "fomopeek",
+   "name": "The attack code in FomoPeek",
+   "public": "2026-09-19",
+   "needs": "app",
+   "fixed": "yes",
+   "versions": "iOS 12.0 to 18.7.2, and 26.0 to 26.1.",
+   "way_in": "Installing FomoPeek 1.1 or 1.2 from Apple’s App Store and opening it.",
+   "takes": "The keychain and files of other apps. Its target list had 19 wallet and note apps.",
+   "fix": "Apple has fixed the flaws it used, and version 1.3 no longer had the code.",
+   "stolen": "Yes. SlowMist traced about 579,984 USDT to one related address; some of the victims had installed the app.",
+   "what_to_do": "If you had version 1.1 or 1.2, make a new wallet on another device and move the coins.",
+   "case": "https://czb.com/en/hacks/fomopeek-ios-2026.html",
+   "page": "https://czb.com/en/hacks/iphone.html#fomopeek",
+   "sources": [
+    "https://slowmist.medium.com/threat-intelligence-analysis-of-fomopeek-app-store-poisoning-and-ios-kernel-exploitation-e568762d11ca",
+    "https://cointelegraph.com/news/fomopeek-ios-app-580k-crypto-theft"
+   ]
+  },
+  {
+   "key": "darksword",
+   "name": "DarkSword",
+   "public": "2026-03-19",
+   "needs": "web",
+   "fixed": "yes",
+   "versions": "iOS 18.4 to 18.7. Later versions of the kit also reach 26.0 to 26.1.",
+   "way_in": "Opening a malicious page or ad landing page, or a normal site that has been tampered with, on an old system. No button has to be pressed.",
+   "takes": "The keychain, app files and photos. Later versions look for screenshots of recovery phrases in Photos.",
+   "fix": "All of it by iOS 26.3. On iOS 18 you need 18.7.3 at least.",
+   "stolen": "Yes. A security firm found victims’ recovery phrases on a server of those who rent out the kit; see “Who uses these tools”. SEAL had 6 reports of robbed iPhone wallets from 28 October to 3 November, about $127,000, and 4 the week before, $434,000, without saying case by case which flaw was used.",
+   "what_to_do": "Update. If you cannot, turn on Lockdown Mode: Apple says it protects against these web attacks.",
+   "case": null,
+   "page": "https://czb.com/en/hacks/iphone.html#darksword",
+   "sources": [
+    "https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain",
+    "https://m.cnyes.com/news/print/6666051",
+    "https://radar.securityalliance.org/seal-weekly-stats-28-oct-3-nov-2026/",
+    "https://censys.com/blog/darksword-coruna-open-directory-finding-report/"
+   ]
+  },
+  {
+   "key": "coruna",
+   "name": "Coruna",
+   "public": "2026-03-04",
+   "needs": "web",
+   "fixed": "yes",
+   "versions": "iOS 13.0 to 17.2.1.",
+   "way_in": "Opening fake Chinese finance sites on an old system (one posed as the WEEX exchange), or the landing page of a malicious ad.",
+   "takes": "Data of wallet apps. Its target list had 18 apps, among them MetaMask, imToken and TronLink.",
+   "fix": "In iOS 17.3. For older phones Apple brought out 15.8.7 and 16.7.15 on 11 March.",
+   "stolen": "Phones were broken into. Censys saw two iPhones on iOS 16.1 and 16.3.1 that had been taken over, on networks in Hangzhou and Hong Kong, and servers of the same kit held victims’ recovery phrases. No sum has been published.",
+   "what_to_do": "Update. If you cannot, turn on Lockdown Mode: Coruna stops by itself when it finds it.",
+   "case": null,
+   "page": "https://czb.com/en/hacks/iphone.html#coruna",
+   "sources": [
+    "https://cloud.google.com/blog/topics/threat-intelligence/coruna-powerful-ios-exploit-kit",
+    "https://support.apple.com/en-us/126776",
+    "https://censys.com/blog/darksword-coruna-open-directory-finding-report/",
+    "https://blog.confiant.com/p/moldyroost-a-malvertising-machine"
+   ]
+  }
+ ],
+ "by_ios": [
+  {
+   "ios": "iOS 27",
+   "web_flaws": "None",
+   "what_to_do": "Update to 27.3. There is no word of a fix for hotd0g, so do not install apps from unknown sources."
+  },
+  {
+   "ios": "iOS 26",
+   "web_flaws": "Below 26.3, yes",
+   "what_to_do": "Update to 26.7.3 or to iOS 27."
+  },
+  {
+   "ios": "iOS 18",
+   "web_flaws": "Below 18.7.3, yes",
+   "what_to_do": "Update to 18.7.12. The iPhone XS, XS Max and XR go no further than iOS 18."
+  },
+  {
+   "ios": "iOS 17",
+   "web_flaws": "17.3 and earlier, yes",
+   "what_to_do": "Apple released no iOS 17 update for iPhones in 2026. Go straight to iOS 18 or later."
+  },
+  {
+   "ios": "iOS 16",
+   "web_flaws": "Below 16.7.15, yes",
+   "what_to_do": "Update to 16.7.16. The iPhone 8, 8 Plus and X go no further than iOS 16."
+  },
+  {
+   "ios": "iOS 15",
+   "web_flaws": "Below 15.8.7, yes",
+   "what_to_do": "Update to 15.8.8. The iPhone 6s, 7 and first SE go no further than iOS 15."
+  },
+  {
+   "ios": "iOS 13, 14",
+   "web_flaws": "Yes",
+   "what_to_do": "Apple says to update to iOS 15 at least. If the phone cannot, do not keep a wallet on it."
+  }
+ ],
+ "findings": [
+  {
+   "key": "moldyroost",
+   "name": "MoldyRoost: reaching people through ads",
+   "date": "2026-11-20",
+   "summary": "From 12 May to 17 November it used more than 480 ad domains to show ads in more than 47 countries and regions. In its largest group Hong Kong came first, then Japan and Singapore; another group used an Agoda ad written in Cantonese that led to a copy of Agoda’s Hong Kong site. On an iPhone that was not updated, opening the landing page was enough; nothing had to be downloaded. Confiant saw no code that works on iOS 26.",
+   "page": "https://czb.com/en/hacks/iphone.html#u-moldyroost",
+   "sources": [
+    "https://blog.confiant.com/p/moldyroost-a-malvertising-machine"
+   ]
+  },
+  {
+   "key": "mch",
+   "name": "“MCH control platform” and “Caishen”: scripts of big sites altered",
+   "date": "2026-11-17",
+   "summary": "On 16 November malicious code was added to third-party scripts used by a number of big sites; Optimizely said someone had used a flaw in its product to change some customers’ projects. Censys confirmed that pages of BBC, Zoom, CNN and other sites loaded the script, and that phones and tablets on iOS 18.6 or earlier were sent the iPhone attack. Both control panels have Chinese names.",
+   "page": "https://czb.com/en/hacks/iphone.html#u-mch",
+   "sources": [
+    "https://censys.com/blog/mch-and-caishen-supply-chain-poisoning-pushes-ios-exploits/"
+   ]
+  },
+  {
+   "key": "prov2",
+   "name": "DarkSword-PROV2: sold on Telegram",
+   "date": "2026-10-19",
+   "summary": "SlowMist matched a running attack panel to this project on GitHub. It appeared on 19 July and was in use from late September; the full version is sold on Telegram, with support for 5,000 USDT. The bait was fake “AI stock analysis” sites and sites for buying luxury watches. In 30 days the panel logged 1,187 attempts, 10 of them successful, and in 9 the data was sent off; the devices were in Hong Kong, South Korea, Malaysia, Jiangxi in China and elsewhere. The attack code runs in full on iOS 18.6 to 18.7.2 and 26.0 to 26.1.",
+   "page": "https://czb.com/en/hacks/iphone.html#u-prov2",
+   "sources": [
+    "https://x.com/SlowMist_Team/status/2112149356346515491",
+    "https://www.blocktempo.com/slowmist-darksword-ios-wallet-attack-live/"
+   ]
+  },
+  {
+   "key": "rental",
+   "name": "A rental panel in Chinese: agents and commissions",
+   "date": "2026-10-07",
+   "summary": "In open server directories Censys found the whole kit and a panel for renting it out, with agent accounts, commission rates and a number of devices per agent; it judges that Chinese speakers run it. Among panels of the same kind it found in July, one login page read “亚太集团” (Asia-Pacific Group), and the servers were mostly in Hong Kong. One copy of a server held 11 victims’ recovery phrases and 179 folders of device data; when checked, only about 0.3 TRX could still be moved directly. Two infected iPhones were on iOS 16.1 and 16.3.1, on networks in Hangzhou and Hong Kong.",
+   "page": "https://czb.com/en/hacks/iphone.html#u-rental",
+   "sources": [
+    "https://censys.com/blog/darksword-coruna-open-directory-finding-report/",
+    "https://censys.com/blog/darkswords-panel-sprawl/"
+   ]
+  }
+ ],
+ "wallets_named": {
+  "names": [
+   "MetaMask",
+   "Phantom",
+   "Trust Wallet",
+   "imToken",
+   "TronLink",
+   "Bitget Wallet",
+   "OKX",
+   "Bitpie",
+   "Exodus",
+   "Uniswap",
+   "Coinbase",
+   "TokenPocket",
+   "Tonkeeper"
+  ],
+  "note": "These reports name 13 wallets. Your wallet being on the list does not mean the wallet itself has a flaw: these kits break into iOS first and then read the data of each wallet. A wallet that is not on the list is not safe either, because the attack also searches Notes and looks for screenshots and QR codes of recovery phrases in Photos. Censys says the kit targets 19 wallets and has named only some of them.",
+  "page": "https://czb.com/en/hacks/iphone.html#wallets",
+  "sources": [
+   "https://censys.com/blog/darksword-coruna-open-directory-finding-report/",
+   "https://blog.confiant.com/p/moldyroost-a-malvertising-machine",
+   "https://www.blocktempo.com/slowmist-darksword-ios-wallet-attack-live/"
+  ]
+ },
+ "claims": [
+  {
+   "key": "newest",
+   "claim": "“The newest iPhone can be robbed without a tap”",
+   "what_we_found": "There is no evidence for this. The known web page flaws are fixed in the newest system, and hotd0g needs a malicious app on the phone first.",
+   "sources": [
+    "https://support.apple.com/en-us/126776",
+    "https://thenextweb.com/news/ios-27-3-private-relay-ip-leak-hotd0g-zero-day"
+   ]
+  },
+  {
+   "key": "six_million",
+   "claim": "“iPhone flaws were used to steal $5.99 million”",
+   "what_we_found": "What Bitquery wrote is that at least 5.99 million USDT left 535 TRON wallets between 5 October and 21 November. It can tie only one of those thefts to an iPhone. For the rest, nobody can say which phone it was or how the keys got out.",
+   "sources": [
+    "https://bitquery.io/investigations/iphone-wallet-drain-tron-usdt"
+   ]
+  },
+  {
+   "key": "ios265",
+   "claim": "“DarkSword also breaks iOS 26.5”",
+   "what_we_found": "SlowMist’s security chief named this as a possibility in September, then said that nothing of the kind can be concluded without technical evidence that can be reproduced.",
+   "sources": [
+    "https://crypto.news/slowmist-warns-darksword-may-target-wallets-on-ios/",
+    "https://cointelegraph.com/news/no-confirmed-crypto-theft-iphone-safari-attack-slowmist"
+   ]
+  },
+  {
+   "key": "forum_tool",
+   "claim": "“A hacking tool works up to iOS 27.2”",
+   "what_we_found": "That is what a seller on an underground forum says. SlowMist’s security chief doubts it and suspects a modified DarkSword.",
+   "sources": [
+    "https://www.chaincatcher.com/article/2304879"
+   ]
+  }
+ ]
+}

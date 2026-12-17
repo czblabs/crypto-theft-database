@@ -16,6 +16,8 @@ configs:
 - config_name: incidents
   data_files: "data/incidents.csv"
   default: true
+- config_name: iphone_flaws
+  data_files: "data/iphone-flaws.csv"
 ---
 
 # Crypto Theft Database
@@ -40,6 +42,16 @@ ds = load_dataset("czbweb3/crypto-theft-database", split="train")
 ```
 
 `data/incidents.json` has the same cases, with `chains` and `sources` as lists and empty values as `null`. In the CSV, `chains` are separated by "; " and `sources` by spaces.
+
+## iPhone flaws
+
+The second part, `iphone_flaws`, is not a list of thefts. It lists the iOS flaws and attack kits behind thefts from iPhone wallets: affected versions, whether opening a web page is enough, whether Apple has fixed it, whether anyone is known to have been robbed, what to do, and the sources. It follows https://czb.com/en/hacks/iphone.html. No attack code or attack steps.
+
+```python
+flaws = load_dataset("czbweb3/crypto-theft-database", "iphone_flaws", split="train")
+```
+
+`data/iphone-flaws.json` also has what to do for each iOS version, what security firms found out about who runs the attack kits, the wallet apps their reports name, and claims without evidence. Field meanings are in the GitHub README.
 
 ## Fields
 

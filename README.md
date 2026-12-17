@@ -34,8 +34,10 @@ Losses are in US dollars at the time of the theft. A year's number depends on ho
 |---|---|
 | `data/incidents.csv` | One row per case, UTF-8 |
 | `data/incidents.json` | The same, with `chains` and `sources` as lists and empty values as `null` |
+| `data/iphone-flaws.csv` | iPhone flaws and attack kits behind wallet thefts, one row per flaw; see *iPhone flaws* |
+| `data/iphone-flaws.json` | The same flaws, plus what to do per iOS version, who runs the kits and the wallets named in the reports |
 
-A scheduled job copies the current data from czb.com every Monday, and from here to [Hugging Face](https://huggingface.co/datasets/czbweb3/crypto-theft-database). [Kaggle](https://www.kaggle.com/datasets/czbweb3/crypto-theft-database) reads the two files from this repository once a week.
+A scheduled job copies the current data from czb.com every Monday, and from here to [Hugging Face](https://huggingface.co/datasets/czbweb3/crypto-theft-database). [Kaggle](https://www.kaggle.com/datasets/czbweb3/crypto-theft-database) reads the two case files from this repository once a week.
 
 ## Fields
 
@@ -69,6 +71,29 @@ A scheduled job copies the current data from czb.com every Monday, and from here
 | `weak_key` | Keys or signatures made with weak randomness |
 | `insider` | Someone inside |
 | `unknown` | Cause not published |
+
+## iPhone flaws
+
+`data/iphone-flaws.csv` and `.json` follow [iPhone flaws used to steal crypto](https://czb.com/en/hacks/iphone.html). They are not theft cases: they list the iOS flaws and attack kits behind thefts from iPhone wallets, and how to be safe. No attack code or attack steps.
+
+| Field (CSV) | Meaning |
+|---|---|
+| `key` | Short name |
+| `name` | Name of the flaw or kit |
+| `public` | Day it was made public |
+| `needs` | `web`: opening a web page on an old system can be enough; `app`: a malicious app has to run on the phone first |
+| `fixed` | `yes`: Apple fixed it; `said`: others say it is closed, Apple has not; `open`: no word of a fix |
+| `versions` | iOS versions affected, as the finder or a security firm gives them |
+| `way_in` | How a phone gets hit |
+| `takes` | What it can reach |
+| `fix` | Whether and where it was fixed |
+| `stolen` | Whether anyone is known to have been robbed through it |
+| `what_to_do` | What to do |
+| `case` | Case page in this database, if there is one |
+| `page` | The section on czb.com |
+| `sources` | Links to the reports used, separated by spaces |
+
+The JSON has the same flaws, with `sources` as a list, and also `by_ios` (what to do for each iOS version), `findings` (what security firms found out about who runs the kits), `wallets_named` (wallet apps those reports name; being named does not mean the app itself has a flaw) and `claims` (claims without evidence, and what the sources say).
 
 ## What counts
 
