@@ -35,7 +35,7 @@
 | `data/incidents.csv` | 每起一行，UTF-8 |
 | `data/incidents.json` | 内容相同，`chains` 和 `sources` 是列表，空值写成 `null` |
 
-每周一自动从 czb.com 同步一次，再同步到 [Hugging Face](https://huggingface.co/datasets/czbweb3/crypto-theft-database)。文件内容是英文，中文的经过写在网站的详情页里。
+每周一自动从 czb.com 同步一次，再同步到 [Hugging Face](https://huggingface.co/datasets/czbweb3/crypto-theft-database)；[Kaggle](https://www.kaggle.com/datasets/czbweb3/crypto-theft-database) 每周从这个仓库取一次文件。文件内容是英文，中文的经过写在网站的详情页里。
 
 ## 字段
 
@@ -48,7 +48,7 @@
 | `chains` | 涉及的链 |
 | `assets` | 被盗的资产，有公开信息才写 |
 | `loss_usd` | 损失（美元）；没有人公布总额的留空 |
-| `recovered_usd` | 公开说过已归还的金额；冻结了但没归还的不算 |
+| `recovered_usd` | 公开说过已归还的美元金额；空着表示没有公布金额，个别案子还了一部分但没说数目。冻结了但没归还的不算 |
 | `attribution` | 谁干的；只有机构或当事方公开认定时才写，并写明是谁认定的 |
 | `page` | 详情页（英文）；去掉地址里的 `/en` 就是中文页 |
 | `sources` | 出处链接 |

@@ -35,7 +35,7 @@ Losses are in US dollars at the time of the theft. A year's number depends on ho
 | `data/incidents.csv` | One row per case, UTF-8 |
 | `data/incidents.json` | The same, with `chains` and `sources` as lists and empty values as `null` |
 
-A scheduled job copies the current data from czb.com every Monday, and from here to [Hugging Face](https://huggingface.co/datasets/czbweb3/crypto-theft-database).
+A scheduled job copies the current data from czb.com every Monday, and from here to [Hugging Face](https://huggingface.co/datasets/czbweb3/crypto-theft-database). [Kaggle](https://www.kaggle.com/datasets/czbweb3/crypto-theft-database) reads the two files from this repository once a week.
 
 ## Fields
 
@@ -48,7 +48,7 @@ A scheduled job copies the current data from czb.com every Monday, and from here
 | `chains` | Blockchains the assets were taken from |
 | `assets` | What was taken, when published |
 | `loss_usd` | Loss in US dollars; empty when nobody has published a total |
-| `recovered_usd` | Publicly reported as returned. Frozen funds that were not returned are not counted |
+| `recovered_usd` | US dollars reported as returned; empty when no amount was published, even if some money came back. Frozen funds that were not returned are not counted |
 | `attribution` | Who did it, only where an agency, a firm or the victim said so publicly, and who says it |
 | `page` | Case page with the story, what happened next and notes on the amount |
 | `sources` | Links to the reports used |

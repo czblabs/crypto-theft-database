@@ -27,6 +27,7 @@ Reported losses add up to $@@LOST@@ billion at the time of each theft; $@@BACK@@
 This copy follows the GitHub repository, which is updated every Monday. Last change: @@DATE@@.
 
 - GitHub: https://github.com/czblabs/crypto-theft-database
+- Kaggle: https://www.kaggle.com/datasets/czbweb3/crypto-theft-database
 - Case pages, with the story and notes on each amount: https://czb.com/en/hacks.html
 - Publisher: CZB, https://czb.com/en/
 
@@ -51,7 +52,7 @@ ds = load_dataset("czbweb3/crypto-theft-database", split="train")
 | `chains` | Blockchains the assets were taken from |
 | `assets` | What was taken, when published |
 | `loss_usd` | Loss in US dollars; empty when nobody has published a total |
-| `recovered_usd` | Publicly reported as returned. Frozen funds that were not returned are not counted |
+| `recovered_usd` | US dollars reported as returned; empty when no amount was published, even if some money came back. Frozen funds that were not returned are not counted |
 | `attribution` | Who did it, only where an agency, a firm or the victim said so publicly, and who says it |
 | `page` | Case page with the story, what happened next and notes on the amount |
 | `sources` | Links to the reports used |
