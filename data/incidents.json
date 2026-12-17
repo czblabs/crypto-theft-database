@@ -419,7 +419,8 @@
    "https://www.securityweek.com/polymarket-returns-3-9-million-to-traders-as-debugbear-cites-dns-hijack/",
    "https://bitquery.io/investigations/polymarket-hack",
    "https://www.forklog.com/en/hackers-steal-2-7-million-from-polymarket-users/",
-   "https://panews.io/articles/01a274dc-b246-7633-9bcc-cc983499c084"
+   "https://panews.io/articles/01a274dc-b246-7633-9bcc-cc983499c084",
+   "https://www.odaily.news/zh-CN/newsflash/547934"
   ]
  },
  {
@@ -450,7 +451,8 @@
    "https://www.bleepingcomputer.com/news/security/binance-links-63-billion-crypto-theft-to-compromised-devops-laptop/",
    "https://www.odaily.news/zh-CN/newsflash/546613",
    "https://www.koreajoongangdaily.com/world/binance-claws-back-first-slice-of-63-billion-it-lost-in-north-korean-heistnbsp/13004718",
-   "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange"
+   "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange",
+   "https://www.odaily.news/zh-CN/newsflash/547934"
   ]
  },
  {
@@ -1236,7 +1238,7 @@
   ],
   "assets": "Assets from at least 18 token vaults, including JLP, SOL and BTC staking vaults",
   "loss_usd": 295700000,
-  "recovered_usd": null,
+  "recovered_usd": 27790,
   "attribution": "Suspected North Korea-linked actors, per Elliptic and Drift's own assessment; TRM Labs also counts it among North Korea's thefts, while Chainalysis said this was yet to be confirmed",
   "page": "https://czb.com/en/hacks/drift-protocol-2026.html",
   "sources": [
