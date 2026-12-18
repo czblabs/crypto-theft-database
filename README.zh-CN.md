@@ -7,7 +7,7 @@
 <!-- table -->
 | 年份 | 起数 | 损失 | 已归还 | 最大的一起 |
 |---|---:|---:|---:|---|
-| 2026 | 68 | $8.83B | $463.4M | [Binance](https://czb.com/hacks/binance-2026.html) $6.34B |
+| 2026 | 68 | $8.84B | $463.4M | [Binance](https://czb.com/hacks/binance-2026.html) $6.34B |
 | 2025 | 33 | $3.04B | $284.0M | [Bybit](https://czb.com/hacks/bybit-2025.html) $1.50B |
 | 2024 | 37 | $2.07B | $190.1M | [DMM Bitcoin](https://czb.com/hacks/dmm-bitcoin-2024.html) $308.0M |
 | 2023 | 27 | $1.49B | $211.1M | [Mixin Network](https://czb.com/hacks/mixin-network-2023.html) $200.0M |
