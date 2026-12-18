@@ -39,6 +39,11 @@ Losses are in US dollars at the time of the theft. A year's number depends on ho
 
 A scheduled job copies the current data from czb.com every Monday, and from here to [Hugging Face](https://huggingface.co/datasets/czbweb3/crypto-theft-database). [Kaggle](https://www.kaggle.com/datasets/czbweb3/crypto-theft-database) reads the two case files from this repository once a week.
 
+## Also on CZB News
+
+- **API:** the same cases as JSON from the [CZB News API](https://news.czb.com/en/api): `GET https://news.czb.com/wp-json/czbnews/v1/open/hacks?lang=en`, with filters for year, victim type, method and chain. A free key comes with a CZB account.
+- **News:** when a case is added or changes, [CZB News](https://news.czb.com/) posts a short item. These items and other security news are collected in the [security topic](https://news.czb.com/topic/security) (in Chinese).
+
 ## Fields
 
 | Field | Meaning |

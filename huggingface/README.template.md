@@ -31,6 +31,8 @@ This copy follows the GitHub repository, which is updated every Monday. Last cha
 - GitHub: https://github.com/czblabs/crypto-theft-database
 - Kaggle: https://www.kaggle.com/datasets/czbweb3/crypto-theft-database
 - Case pages, with the story and notes on each amount: https://czb.com/en/hacks.html
+- The same cases as JSON from the CZB News API: https://news.czb.com/en/api
+- News items on new cases and updates (in Chinese): https://news.czb.com/topic/security
 - Publisher: CZB, https://czb.com/en/
 
 ## Load it
