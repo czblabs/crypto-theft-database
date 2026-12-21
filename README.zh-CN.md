@@ -41,7 +41,7 @@
 
 ## 在 CZB 资讯上
 
-- **接口**：同样的案件可以从 [CZB 资讯 API](https://news.czb.com/api) 按 JSON 取：`GET https://news.czb.com/wp-json/czbnews/v1/open/hacks`，能按年份、受害方类型、被盗方式和链筛选。登录 CZB 账号就能免费领密钥。
+- **接口**：同样的案件可以从 [CZB 资讯 API](https://news.czb.com/api) 按 JSON 取：`GET https://news.czb.com/wp-json/czbnews/v1/open/hacks`，能按年份、受害方类型、被盗方式和链筛选。不用注册，也不用密钥。
 - **快讯**：新收录或有进展的案子，[CZB 资讯](https://news.czb.com/)会发一条快讯，和其他安全新闻一起收在[「安全事件」专题](https://news.czb.com/topic/security)。
 - **词条**：数据里常见的说法，比如[私钥](https://news.czb.com/glossary/private-key)、[助记词](https://news.czb.com/glossary/seed-phrase)、[钓鱼攻击](https://news.czb.com/glossary/phishing)、[闪电贷](https://news.czb.com/glossary/flash-loan)，在 CZB 资讯的词条库里有解释。
 
